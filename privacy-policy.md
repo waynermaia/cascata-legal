@@ -1,8 +1,8 @@
 # Cascata Privacy Policy
 
-**Version:** 2.0 · **Last updated:** November 24, 2026
+**Version:** 3.0 · **Last updated:** December 1, 2026
 
-This policy explains what personal data the Cascata app handles, where it comes from, what it is for, who it is shared with, how long it is kept and how you exercise your rights. It applies together with the Cascata Terms of Use.
+This policy explains what personal data the Cascata app and the cascata.pro website handle, where it comes from, what it is for, who it is shared with, how long it is kept and how you exercise your rights. It applies together with the Cascata Terms of Use.
 
 Giving data is always your choice. Some features, however, do not work without it: for example, without signing in there is no way to take your progress to another device.
 
@@ -15,6 +15,9 @@ Giving data is always your choice. Some features, however, do not work without i
 - We send **usage statistics** tied to a random install code, **without your name, e-mail, age, typed text or location**. You can turn this off in Settings.
 - The **teacher** and the **natural voice** run **on the device itself**. The conversation only leaves the phone if you turn on, in the Lab, the teacher through the API with your own Anthropic key.
 - **Children** use the app through a profile created by a responsible adult.
+- The **subscription** is billed by Apple or Google. We never see your card details.
+- **Cascata Studio** makes videos on the device. They only leave it when you save them to the gallery or share them.
+- On the **cascata.pro website**, the waiting list keeps your e-mail only to tell you about the launch and the test invitation. If you create an account at the end of the website quiz, the answers are kept in your account so the app can start with them.
 - **We do not sell** data, **we do not advertise**, we do not use the device's advertising identifier and we do not use your data to train artificial intelligence.
 - You can ask for access to, correction of, a copy of or deletion of your data at any time.
 
@@ -26,7 +29,7 @@ Giving data is always your choice. Some features, however, do not work without i
 
 **Data protection officer (encarregado, DPO):** Wayner Maia, at **contato@cascata.pro** or at the address above.
 
-This policy applies to everyone who uses the Cascata app on iPhone, iPad or Android, in any country, to the parents and guardians of children and teenagers who use the app, and to anyone who writes to us by e-mail. It does not cover other companies' websites and services that you open from the app; those have their own policies.
+This policy applies to everyone who uses the Cascata app on iPhone, iPad or Android, in any country, to the parents and guardians of children and teenagers who use the app, to anyone who visits the cascata.pro website or joins the waiting list, and to anyone who writes to us by e-mail. It does not cover other companies' websites and services that you open from the app; those have their own policies.
 
 We follow Brazil's General Data Protection Law (LGPD, Law 13,709/2018). The policy also covers what the GDPR (Europe and the UK), US state privacy laws and COPPA (children in the US) ask for. See sections 11 and 12.
 
@@ -48,7 +51,7 @@ Some features exist only in certain versions of the app, or sit under **Settings
 
 ### 2.2 Progress, practice and settings
 
-- **What data:** path steps (stars, attempts, when mastered), songs played (accuracy, stars, number of times), recent sessions, days in a row of practice, XP, time practised per day, daily goal, challenges, saved songs, looped passages, calibrations and settings. Also the MIDI and MusicXML files you import, the lessons of imported songs, the videos you record and a recent history of usage events (up to 300 on iPhone and 50 on Android).
+- **What data:** path steps (stars, attempts, when mastered), songs played (accuracy, stars, number of times), recent sessions, days in a row of practice, XP, time practised per day, daily goal, challenges, saved songs, looped passages, calibrations and settings. Also the MIDI and MusicXML files you import, the lessons of imported songs, the videos you record or make in Studio and a recent history of usage events (up to 300 on iPhone and 50 on Android).
 - **Where it comes from:** your use of the app.
 - **What for:** showing your progress, picking up where you left off and fitting the path to what you already know.
 - **Legal basis:** performance of a contract.
@@ -58,21 +61,22 @@ Some features exist only in certain versions of the app, or sit under **Settings
 
 - **Account data:** if you sign in with Google, we receive from Google the account identifier, name, e-mail and the address of the account photo. Today Google is the only way to sign in.
 - **Synced data:** one document per account with the profiles (name, age, avatar and first answers), each profile's progress and settings (section 2.2, without the files), XP, time practised, goals and challenges. Progress stores each song's identifier; for an imported MIDI or MusicXML file, that identifier contains the file name. We do not sync audio, videos, music files, keys, the conversation with the teacher, or the name and e-mail of the Google account.
-- **Where it comes from:** from Google, at sign-in, and from your use of the app.
-- **What for:** creating and keeping the account, and taking your progress to the other devices you sign in on.
-- **Legal basis:** performance of a contract.
-- **Where it is kept:** the account in Firebase Authentication (Google, USA); the synced document in Cloud Firestore (Google), in São Paulo, Brazil. On the device, the access tokens are kept in the Keychain (iPhone) or encrypted by the Android Keystore (Android). The account photo is loaded straight from Google's servers.
-- **For how long:** while the account exists. When you delete the account in the app, the account and the synced document are erased at once.
+- **Website quiz answers:** if you answer the quiz on cascata.pro and create the account at the end of it, the answers are kept in your account: name, age, piano experience, whether you have a piano and which instrument, whether you plan to get one, how you heard of Cascata, motivations, goals, days per week and minutes per day of practice, the first song, how many people at home want to play and any free text you write. When you sign in to the app with the same account and choose the option for having taken the quiz on the website, the app reads the answers to fill in the start and only asks what is missing. The app does not use the number of people at home or the free text.
+- **Where it comes from:** from Google, at sign-in, from the website quiz and from your use of the app.
+- **What for:** creating and keeping the account, taking your progress to the other devices you sign in on and starting the app with the answers you already gave on the website.
+- **Legal basis:** performance of a contract; for the quiz answers, steps prior to the contract, at your request (art. 7, V).
+- **Where it is kept:** the account in Firebase Authentication (Google, USA); the synced document and the quiz answers in Cloud Firestore (Google), in São Paulo, Brazil. Only you, signed in to your account, can read these documents. On the device, the access tokens are kept in the iPhone Keychain, on this device only (they do not go into backups restored on another device), or encrypted by the Android Keystore (Android). The account photo is loaded straight from Google's servers.
+- **For how long:** while the account exists. When you delete the account in the app, the account, the synced document and the website quiz answers are erased at once.
 
 ### 2.4 Usage statistics and identifiers
 
 - **What data:**
-  - **usage events:** what you do in the app, such as opening the app, viewing a screen, starting or finishing a practice (with the song, hands, tempo, mode, accuracy, stars, duration and wrong notes), moving along the path, changing a setting or the language, completing a challenge, sharing a result, importing a song (only the kind and whether it worked) and subscribing (which plan). Of profiles, only the number of profiles created, switched or deleted;
+  - **usage events:** what you do in the app, such as opening the app, viewing a screen, starting or finishing a practice (with the song, hands, tempo, mode, accuracy, stars, duration and wrong notes), moving along the path, changing a setting or the language, completing a challenge, sharing a result, importing a song (only the kind and whether it worked), seeing the subscription offer and subscribing (which plan). Of profiles, only the number of profiles created, switched or deleted;
   - **install identifier:** a random code the app creates the first time it opens. It is not the device's advertising identifier;
   - **technical data:** app version, operating system and version, language, A/B test groups, features turned on and short technical messages when sync fails;
   - **link to the account:** if you sign in, the account identifier is linked to the install identifier;
   - **IP address:** it arrives with the connection. The app asks the statistics service **not to infer your location** from it.
-- **What we do not send:** profile name, age, e-mail, phone number, the text you type, the conversation with the teacher, links, titles of songs imported by link, audio and location. One caveat: the identifier of a MIDI or MusicXML file you imported contains the file name and may appear in some events.
+- **What we do not send:** profile name, age, e-mail, phone number, the text you type, the conversation with the teacher, links, titles of songs imported by link, audio and location. An imported song appears in events only as "imported", without the file name.
 - **What for:** understanding how the app is used, finding and fixing faults, comparing versions and improving the lessons.
 - **Legal basis:** legitimate interest (art. 7, IX), with the option to turn it off. For children, see section 10.
 - **Where it is kept:** PostHog, in the USA, for 12 months.
@@ -82,7 +86,8 @@ Some features exist only in certain versions of the app, or sit under **Settings
 
 - **Microphone:** the app listens to the piano to recognise the notes **on the device and in real time**. Practice sound stays only in memory and is not recorded or sent. The microphone only records when you ask: in a video (below), in spoken feedback (section 2.6) or in a recording you choose to import (section 2.7).
 - **MIDI keyboard:** by cable or Bluetooth, the app reads the notes you play. They do not leave the device. On Android, the search for Bluetooth keyboards is not used to locate you.
-- **Camera and screen:** if you record a video of yourself playing, the app uses the camera, the screen and the microphone. The video stays on the device and only leaves it if you share it or save it to your gallery.
+- **Camera and screen (in some versions):** if you record a video of yourself playing, the app uses the camera, the screen and the microphone. The video stays on the device and only leaves it if you share it or save it to your gallery.
+- **Cascata Studio:** builds and exports a song's video on the device itself. If you choose a photo or a video from your gallery for the background, the app reads only the item chosen, and it does not leave the device. The finished video stays in the app and only leaves it if you save it to the gallery or share it. We do not receive your videos.
 - **Legal basis:** performance of a contract. Permissions are requested by the operating system and you can withdraw them at any time in the device settings.
 
 ### 2.6 Spoken feedback about a lesson (in some versions)
@@ -126,8 +131,8 @@ These features also depend on Cascata's lesson server and may not exist in the v
 
 ### 2.10 Subscription and purchases
 
-- **What data:** purchases are made in the App Store (Apple) or Google Play (Google). **We do not receive the card number, the billing name or the address.** The app receives from the store, on the device, the plan, whether the subscription is active, the dates and the proof of purchase, which may be checked on the device itself. In the statistics, we record that a subscription happened and for which plan.
-- **What for:** unlocking paid content and knowing how many people subscribe to each plan.
+- **What data:** purchases are made in the App Store (Apple) or Google Play (Google). **We do not receive the card number, the billing name or the address.** The app receives from the store, on the device, the plan (Individual, Duo or Family, monthly or yearly), whether the subscription is active and will renew, the dates, whether the store account subscribed before (to know whether the free trial applies) and the proof of purchase, which the app checks on the device itself. On the Individual plan, the app keeps on the device which profile owns the subscription. In the statistics, we record when the subscription offer appears, that a subscription happened and for which plan.
+- **What for:** unlocking paid content for the profiles the plan covers and knowing how many people subscribe to each plan.
 - **Legal basis:** performance of a contract; legitimate interest, for the statistics.
 - **Where it is kept:** the purchase stays with Apple or Google, under their rules. The status stays on the device. The subscription event stays in PostHog for the statistics period.
 
@@ -135,7 +140,17 @@ These features also depend on Cascata's lesson server and may not exist in the v
 
 Practice reminders and the notice that an imported song is ready are scheduled on the device itself. The app does not use a push notification service and does not create a push identifier.
 
-### 2.12 What we do not do
+### 2.12 The cascata.pro website: waiting list, quiz and website statistics
+
+The cascata.pro website is built and hosted on the **Lume** platform (Autobuilder), which runs on the global **Cloudflare** network.
+
+- **Waiting list.** If you sign up, we keep your name, e-mail, platform (iPhone or Android), instrument, level, reason (free text, if you write one), the page you came from and the link's campaign parameters (UTM), the language and, if you took the quiz, its answers. **What for:** announcing the launch and inviting you to the test. On Android, the invitation works like this: we add your e-mail to the Google Play testers list, and Google opens the test to the Google account with that e-mail. **Legal basis:** consent (art. 7, I), which you give by signing up and may withdraw at any time. **For how long:** until you ask to leave, or until 12 months after the invitation or the app's launch on your platform, whichever comes first. **How to leave:** write to contato@cascata.pro. We send no other kind of e-mail and do not pass the list to anyone except Google, for the test invitation.
+- **Quiz statistics.** While you answer, the website keeps **in your browser** (local storage, not a cookie) a random session code, the answers in progress, your sound preference and the campaign parameters, and sends our server each step of the quiz (the action, the screen and the value chosen), linked only to the session code, with no name or e-mail. **What for:** seeing at which step people give up and improving the quiz. **Legal basis:** legitimate interest (art. 7, IX). **For how long:** 12 months. To erase what is kept in the browser, clear the site's data in your browser settings.
+- **Quiz with an account.** If you create the free account at the end of the quiz, the website uses Google sign-in and saves the answers in your account (section 2.3).
+- **Technical data.** Like any website, Lume and Cloudflare receive the IP address, the browser and the page requested, to deliver the site and protect it from attacks. The typeface comes from Google Fonts, which also receives the IP of whoever opens the site.
+- The waiting list and the website quiz are for people 18 or older. If you tell the quiz your age or how many people live in your home, we use it only to put together the family plan, in each child's best interest.
+
+### 2.13 What we do not do
 
 - We do not sell or rent personal data.
 - We do not use data for advertising, do not share data with ad networks and have no advertising or marketing attribution SDK.
@@ -153,12 +168,14 @@ Practice reminders and the notice that an imported song is ready are scheduled o
 - **From you:** when you create a profile, answer the first questions, write a report, record feedback, import a song or send us an e-mail.
 - **Automatically:** through your use of the app, with the permissions you gave (microphone, camera, Bluetooth, notifications) and through usage statistics.
 - **From other companies:** from Google, when you sign in with your Google account; from Apple or Google, about your subscription; and from the sites the imported links come from (title and cover).
+- **From the website:** when you join the waiting list, answer the quiz or create the account at the end of it.
 
 ---
 
 ## 4. Cookies, SDKs and other technologies
 
 - The app **does not use cookies** or session-recording technologies.
+- The **cascata.pro website** uses no cookies, ad tools or third-party statistics. It keeps in the browser (local storage) only what section 2.12 describes, and Google sign-in on the quiz keeps in the browser what it needs to keep you signed in. Cloudflare may use strictly necessary security cookies against bots and attacks. The legal pages are on GitHub Pages, which receives the IP address of whoever opens them, under GitHub's rules.
 - The app **has no advertising, marketing attribution or social media SDK.**
 - Other companies' services that the app uses and that receive data:
   - **sign-in:** Google Sign-In (iPhone), Credential Manager and Google Play services (Android), and Firebase Authentication;
@@ -180,8 +197,9 @@ Practice reminders and the notice that an imported song is ready are scheduled o
 - **Google** (Firebase Authentication, USA; Cloud Firestore, Brazil), only for those who sign in: sign-in and sync.
 - **Modal Labs, Inc.** (USA), only for those who import songs, in versions that have the feature: separating the instruments and writing out the notes. It uses the audio only during processing.
 - **Hugging Face** (USA): hosts the teacher and voice files you download.
+- **Lume** (Autobuilder platform), on the global network of **Cloudflare, Inc.** (USA): hosts the cascata.pro website and keeps the waiting list and the quiz statistics.
 
-**Stores.** Apple and Google distribute the app and handle payments, as independent controllers, under their own policies.
+**Stores.** Apple and Google distribute the app and handle payments, as independent controllers, under their own policies. For people who asked for the Android test invitation, we give Google Play the e-mail provided, to open the test.
 
 **At your initiative.** When you share a video or a result (through the share sheet, the gallery or Instagram), send a report through your e-mail app or turn on the teacher through the API with your Anthropic key, the data goes to whoever you chose, and from then on its handling follows that service's rules.
 
@@ -229,6 +247,9 @@ We may ask for information to confirm that the request is yours or from someone 
 
 - **Data on the device:** until you delete the profile, clear the app's data or uninstall it.
 - **Account and synced progress:** while the account exists; erased at once when you delete the account in the app, or within 15 days of a request by e-mail.
+- **Website quiz answers:** while the account exists; erased together with the account.
+- **Waiting list:** until you ask to leave, or until 12 months after the invitation or the app's launch on your platform.
+- **Website quiz statistics:** 12 months.
 - **Usage statistics:** 12 months.
 - **Spoken feedback:** up to 90 days after it is sent.
 - **Imported music:** audio deleted at the end of processing; lesson files and request record within 24 hours; searches, up to 1 hour in memory.
@@ -242,7 +263,7 @@ After these periods we delete or anonymise the data, unless the law requires us 
 
 ## 8. International transfers
 
-Some processors are outside Brazil, mainly in the USA (PostHog, Google Firebase Authentication, Modal Labs, Hugging Face). In those cases, the transfer follows the standard contractual clauses approved by the ANPD (Resolution CD/ANPD No. 19/2024) or another mechanism in art. 33 of the LGPD. For people in the European Economic Area, the UK or Switzerland, we use the European Commission's standard contractual clauses (with the UK and Swiss addenda) or the EU-US Data Privacy Framework, when the processor takes part in it.
+Some processors are outside Brazil, mainly in the USA (PostHog, Google Firebase Authentication, Modal Labs, Hugging Face) and on Cloudflare's global network (the cascata.pro website). In those cases, the transfer follows the standard contractual clauses approved by the ANPD (Resolution CD/ANPD No. 19/2024) or another mechanism in art. 33 of the LGPD. For people in the European Economic Area, the UK or Switzerland, we use the European Commission's standard contractual clauses (with the UK and Swiss addenda) or the EU-US Data Privacy Framework, when the processor takes part in it.
 
 The synced document and the lesson server are in Brazil.
 
@@ -251,7 +272,7 @@ The synced document and the lesson server are in Brazil.
 ## 9. Security
 
 - The app's communications with the services in section 5 use encrypted connections (HTTPS/TLS).
-- The account access tokens, and the Anthropic key if you use one, are kept in the iPhone Keychain or encrypted by the Android Keystore.
+- The account access tokens, and the Anthropic key if you use one, are kept in the iPhone Keychain, on this device only, or encrypted by the Android Keystore.
 - On Android, the app's data is excluded from Google backup. On iPhone, iCloud may include the app's data in the backups you turned on; those backups are made by Apple, under your account.
 - The teacher and voice files are checked against a digital fingerprint (SHA-256) after download.
 - We give access to data only to those who need it and require the same of our processors.
@@ -269,7 +290,9 @@ Cascata may be used by children and teenagers, **always through a responsible ad
 - **What leaves the device.** If the adult signs in, the child's profile and progress go into sync (section 2.3). If statistics are on, the device's usage events go to PostHog without the child's name or age. The adult can turn statistics off under **Settings > Privacy**.
 - **Consent.** By creating a child's profile, the adult states that they are the parent or guardian and authorises the use described in this policy. We always handle children's and teenagers' data in their best interest (art. 14 of the LGPD and Brazil's Child and Adolescent Statute) and only what the app needs to work.
 - **Features for the adult.** Spoken feedback (section 2.6) should be recorded by the adult or with the adult nearby. The teacher through the API with your own key, the Lab and purchases are for adults.
-- **No advertising.** We do not advertise to or build commercial profiles of children and teenagers.
+- **No advertising.** We do not advertise to or build commercial profiles of children and teenagers. The app has no ads, no chat between users, no public ranking and no social network, and purchases go through the store, where the parent can require approval for each purchase.
+- **Family plans.** On the Duo and Family plans, the adult's subscription opens Premium for the household's profiles (Terms, section 9.2). No profile's data is shown to another profile beyond what already appears on the same device.
+- **Brazilian law.** We follow art. 14 of the LGPD, the Child and Adolescent Statute and the Digital Statute of Children and Adolescents (Law 15,211/2025), with the most protective settings as the default whenever they do not stop the app from working.
 - **The parent's rights.** The parent or guardian can, at any time, view, correct or delete the child's profile under Settings > Family, turn statistics off and ask for deletion of any of the child's data, or withdraw consent, at contato@cascata.pro.
 - **Other countries.** In the USA, these rules apply to children under 13 (COPPA). In Europe, up to the age set by each country (13 to 16).
 - If we learn that we handled a child's data without a parent's or guardian's authorisation, we will delete that data.
@@ -289,14 +312,14 @@ This section addresses US state privacy laws, such as those of California (CCPA/
 
 ## 12. For residents of the European Economic Area, the UK or Switzerland
 
-- **Legal bases (GDPR art. 6):** performance of a contract, for the profile, progress, account, sync, import and purchases; legitimate interest, for usage statistics and problem reports (our interest is keeping the app working and improving it, and you can object by turning statistics off); consent, for spoken feedback; legal obligation, for keeping records the law requires.
+- **Legal bases (GDPR art. 6):** performance of a contract, for the profile, progress, account, sync, import and purchases; legitimate interest, for usage statistics and problem reports (our interest is keeping the app working and improving it, and you can object by turning statistics off); consent, for spoken feedback and the website waiting list; legal obligation, for keeping records the law requires.
 - **Rights:** besides those in section 6, you have the right to restriction of processing and to complain to the data protection authority of the country where you live or work.
 
 ---
 
 ## 13. Changes to this policy
 
-We may update this policy when the app or the law changes. The version in force is always in the app (Settings > About) and on Cascata's public page, with the date of the last update. If the change is relevant, we will tell you in the app before it takes effect and, when the law requires, ask for your consent again. A feature that sends new data off the device only enters the app after it is described here.
+We may update this policy when the app or the law changes. The version in force is always in the app (Settings > About) and on Cascata's public page, with the date of the last update. If the change is relevant, we will tell you in the app at least 30 days before it takes effect and, when the law requires, ask for your consent again. A feature that sends new data off the device only enters the app after it is described here.
 
 ---
 

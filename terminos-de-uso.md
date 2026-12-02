@@ -2,9 +2,23 @@
 
 # Términos de Uso de Cascata
 
-**Versión:** 2.0 · **Última actualización:** 24 de noviembre de 2026
+**Versión:** 3.0 · **Última actualización:** 1 de diciembre de 2026
 
-Estos Términos son el contrato entre tú y Cascata para el uso de la app. La Política de Privacidad forma parte de ellos y explica qué hacemos con tus datos. Lee los dos antes de usar la app.
+Estos Términos son el contrato entre tú y Cascata para el uso de la app y del sitio cascata.pro. La Política de Privacidad forma parte de ellos y explica qué hacemos con tus datos. Lee los dos antes de usar la app. Si algo no queda claro, escribe a contato@cascata.pro.
+
+---
+
+## En pocas palabras
+
+Este resumen no sustituye el texto completo, pero destaca los puntos que más te importan:
+
+- **La primera clase es gratis.** El resto es de Cascata Premium, una suscripción que cobra Apple o Google (sección 9).
+- **La suscripción se renueva sola** hasta que la canceles en la tienda, al menos 24 horas antes del final del periodo. La prueba gratuita del plan anual se convierte en cobro si no cancelas a tiempo (secciones 9.4 y 9.5).
+- **Puedes desistir en 7 días** y recibir lo que pagaste, como establece el Código de Defensa del Consumidor de Brasil (sección 9.7).
+- **Lo que importas o publicas es responsabilidad tuya.** Usa solo música que tengas derecho a usar (secciones 10 y 13).
+- **La app enseña, pero no garantiza resultados**, y el profesor con IA puede equivocarse (secciones 2, 15 y 19).
+- **Haz pausas y para si duele** (sección 16).
+- **Tus derechos de consumidor valen siempre.** Nada de estos Términos los elimina (sección 19).
 
 ---
 
@@ -20,9 +34,11 @@ En este texto, "nosotros" y "Cascata" se refieren al desarrollador de la app. "T
 
 ## 2. El servicio
 
-Cascata enseña piano y teclado con una ruta de clases, notas que caen hasta la tecla correcta, partitura, ejercicios, desafíos, un profesor que funciona en el dispositivo y canciones del catálogo. La app escucha lo que tocas por el micrófono o por un teclado MIDI.
+Cascata enseña piano y teclado con una ruta de clases narradas, notas que caen hasta la tecla correcta, partitura, ejercicios, juegos, teoría, desafíos, un profesor que funciona en el dispositivo, canciones del catálogo y Cascata Studio, que crea videos de las canciones. La app escucha lo que tocas por el micrófono o por un teclado MIDI.
 
-- **Versiones y funciones en prueba.** Algunas funciones solo existen en ciertas versiones de la app o están en **Ajustes > Laboratorio** mientras se prueban (por ejemplo, la importación de canciones por el servidor, la opinión por voz sobre la clase, el inicio de sesión y el profesor por API). Las funciones en prueba pueden fallar, cambiar o salir de la app.
+El sitio **cascata.pro** presenta la app y tiene la lista de espera y el cuestionario de inicio. Estos Términos también valen para el sitio, en lo que corresponda.
+
+- **Versiones y funciones en prueba.** Algunas funciones solo existen en ciertas versiones de la app (por ejemplo, Cascata Studio, la grabación de videos, la importación de canciones por el servidor y la opinión por voz sobre la clase). Otras están en **Ajustes > Laboratorio** mientras se prueban (por ejemplo, el profesor por API). El inicio de sesión puede no aparecer en todas las versiones. Las funciones en prueba pueden fallar, cambiar o salir de la app.
 - **Sin garantía de resultado.** La app ayuda a estudiar, pero el aprendizaje depende de cada persona. No prometemos un resultado concreto ni un plazo para aprender.
 
 ---
@@ -38,10 +54,11 @@ Para aceptar, debes ser mayor de edad y capaz de celebrar un contrato según la 
 ## 4. Edad, perfiles de la familia y niños
 
 - **El adulto es el titular.** Quien instala y configura la app, crea los perfiles, inicia sesión, se suscribe y da los consentimientos es un adulto (mayor de 18 años).
-- **Perfiles.** Cada persona que toca tiene su perfil, con su ruta, su progreso y sus ajustes. Caben hasta seis perfiles en el mismo dispositivo, en **Ajustes > Familia**. Todos los perfiles del dispositivo usan la misma suscripción (sección 9.8); no hay plan de pago por perfil.
+- **Perfiles.** Cada persona que toca tiene su perfil, con su ruta, su progreso y sus ajustes. Caben hasta seis perfiles en el mismo dispositivo, en **Ajustes > Familia**. Cuántos perfiles abre la suscripción depende del plan (sección 9.2). Los perfiles son para ti y para las personas de tu casa o de tu familia, no para revender ni compartir el acceso con otras personas.
 - **Niños y adolescentes.** Los menores de 18 años solo usan la app con la autorización y el acompañamiento de su padre, madre o tutor legal, en un perfil creado por el adulto. En el perfil de un niño, usa un apodo en lugar del nombre completo.
 - **Funciones para adultos.** El Laboratorio, el profesor por API con clave propia, la opinión por voz y las compras son para el adulto, o para el niño solo con el adulto cerca.
 - **Acompañamiento.** El responsable debe acompañar el uso, revisar los ajustes de privacidad (por ejemplo, desactivar las estadísticas en Ajustes > Privacidad) y puede borrar el perfil y los datos del niño en cualquier momento, como explica la Política de Privacidad.
+- **Una app pensada para la familia.** Cascata no tiene anuncios, chat entre usuarios, ranking público ni red social. Las compras pasan por la tienda, donde el responsable puede exigir la aprobación de cada compra (por ejemplo, "Solicitar la compra" de Apple o la aprobación de compras de Google Play).
 
 ---
 
@@ -78,7 +95,9 @@ Te comprometes a no:
 - usar robots o medios automáticos para acceder a la app o a nuestros servidores;
 - sobrecargar, poner a prueba la seguridad o entorpecer el funcionamiento de nuestros servicios;
 - hacerte pasar por otra persona o dar información falsa sobre la edad o la autorización de un responsable;
-- usar la app de forma comercial (por ejemplo, revender el acceso) sin nuestra autorización por escrito.
+- usar las clases, las canciones, las partituras, los arreglos, las narraciones, las imágenes, las animaciones o los videos de la app para entrenar o ajustar modelos de inteligencia artificial, o extraerlos de forma masiva por cualquier medio;
+- quitar, ocultar o alterar la marca de Cascata en los videos que la llevan (sección 13);
+- compartir la suscripción o los perfiles con personas fuera de tu casa o de tu familia, o usar la app de forma comercial (por ejemplo, revender el acceso) sin nuestra autorización por escrito.
 
 ---
 
@@ -92,21 +111,35 @@ Los profesores de música pueden usar Cascata como apoyo en sus clases y recomen
 
 ### 9.1 Qué es gratis y qué es de la suscripción
 
-Una parte de Cascata es gratis para todos, como el primer curso de la ruta y la canción que elegiste, estudiada por partes. El resto de la ruta es para suscriptores. Antes de tocar, la app muestra qué está abierto y qué requiere suscripción. Lo que ya alcanzaste antes de que existiera la suscripción sigue abierto. Mientras la suscripción no esté a la venta en tu versión de la app, todo el contenido queda abierto.
+Cascata es gratis para descargar. Sin suscripción, puedes explorar la app (la pantalla de inicio, los cursos, la lista de canciones y los ajustes) y hacer **la primera clase** de la ruta, completa.
 
-### 9.2 Cobro por las tiendas
+Todo lo demás es de **Cascata Premium**: las otras clases, las canciones del catálogo, la canción elegida estudiada por partes, los juegos, la teoría, la lectura de partitura, la importación, el profesor y Cascata Studio. La app muestra lo que requiere la suscripción antes de que toques. Sin la suscripción, nada de lo que ya tocaste queda abierto, pero tu progreso se guarda y vuelve cuando te suscribas.
 
-La compra la hace y la cobra el **App Store (Apple)** o **Google Play (Google)**, con el medio de pago de tu cuenta en la tienda. Los planes, el precio, la moneda, los impuestos y la periodicidad aparecen en la pantalla de compra antes de que confirmes. No recibimos ni guardamos los datos de tu tarjeta. Si la tienda no logra cobrar, el acceso al contenido de pago puede suspenderse hasta que se haga el pago, según las reglas de la tienda.
+### 9.2 Planes
 
-### 9.3 Renovación automática
+Cascata Premium tiene tres planes, cada uno **mensual** o **anual**:
+
+- **Individual:** abre Premium para un perfil, el que estaba en uso en el momento de la compra;
+- **Dúo:** lo abre para los dos primeros perfiles del dispositivo;
+- **Familia:** lo abre para los cinco primeros perfiles del dispositivo.
+
+"Primeros" sigue el orden en que se crearon los perfiles en Ajustes > Familia. Un perfil que el plan no cubre funciona como sin suscripción, y la app muestra el cambio a un plan mayor cuando exista. El precio, la moneda, los impuestos y la periodicidad de cada plan aparecen en la pantalla de compra antes de que confirmes.
+
+### 9.3 Cobro por las tiendas
+
+La compra la hace y la cobra el **App Store (Apple)** o **Google Play (Google)**, con el medio de pago de tu cuenta en la tienda. No recibimos ni guardamos los datos de tu tarjeta; la app solo recibe de la tienda el comprobante de la compra y lo verifica en el propio dispositivo. Si la tienda no logra cobrar, el acceso al contenido de pago puede suspenderse hasta que se haga el pago, según las reglas de la tienda.
+
+### 9.4 Renovación automática
 
 La suscripción **se renueva sola** al final de cada periodo, por el mismo precio y con el mismo medio de pago, salvo que la canceles **al menos 24 horas antes** del final del periodo. La tienda cobra la renovación en las 24 horas anteriores al final del periodo.
 
-### 9.4 Prueba gratuita
+### 9.5 Prueba gratuita
 
-Podemos ofrecer un periodo de prueba gratuita, con la duración que muestra la pantalla de compra. Si no cancelas al menos 24 horas antes del final de la prueba, el cobro empieza automáticamente, por el importe y con la periodicidad que muestra la pantalla de compra. La prueba vale una vez por persona o cuenta de la tienda, según las reglas de la tienda. Podemos cambiar o terminar las ofertas de prueba, sin afectar una prueba ya empezada.
+Los planes anuales pueden venir con **7 días gratis**. La duración exacta aparece en la pantalla de compra. La prueba vale una vez por cuenta de la tienda, para quien nunca se suscribió a Cascata, según las reglas de la tienda. Durante la prueba tienes el Premium completo del plan elegido.
 
-### 9.5 Cómo cancelar
+**Si no cancelas al menos 24 horas antes del final de la prueba, la tienda cobra automáticamente el precio del plan anual** que muestra la pantalla de compra, y la suscripción pasa a renovarse cada año. Podemos cambiar o terminar las ofertas de prueba, sin afectar una prueba ya empezada.
+
+### 9.6 Cómo cancelar
 
 Cancelar es sencillo y no requiere hablar con nosotros:
 
@@ -115,9 +148,11 @@ Cancelar es sencillo y no requiere hablar con nosotros:
 
 Después de cancelar, mantienes el acceso al contenido de pago hasta el final del periodo ya pagado y, después, vuelves al contenido gratuito. Tu progreso no se pierde. Desinstalar la app o eliminar la cuenta **no** cancela la suscripción.
 
-### 9.6 Derecho de desistimiento y reembolso
+### 9.7 Derecho de desistimiento y reembolso
 
-Si estás en Brasil, puedes desistir de la contratación en un plazo de **7 (siete) días** desde la compra, con la devolución íntegra del importe pagado, conforme al art. 49 del Código de Defensa del Consumidor de Brasil, en la medida en que se aplique a la contratación.
+Si estás en Brasil, puedes desistir de la contratación en un plazo de **7 (siete) días** desde la compra, con la devolución íntegra del importe pagado, conforme al art. 49 del Código de Defensa del Consumidor de Brasil. Si la suscripción empezó con una prueba gratuita, también puedes desistir en un plazo de 7 días desde el primer cobro.
+
+Si un fallo nuestro impide usar lo que pagaste y no logramos resolverlo, tienes los derechos que garantiza el Código de Defensa del Consumidor, como la rebaja proporcional del precio o la devolución del importe.
 
 Como el pago lo procesa la tienda, el pedido de reembolso normalmente se hace a ella:
 
@@ -126,13 +161,19 @@ Como el pago lo procesa la tienda, el pedido de reembolso normalmente se hace a 
 
 Si la tienda rechaza un pedido hecho dentro de ese plazo, escribe a **contato@cascata.pro** y te ayudaremos a resolverlo. Fuera de ese caso, los reembolsos siguen las políticas de la tienda y la ley de tu país, incluido el derecho de desistimiento de quien vive en la Unión Europea o el Reino Unido, cuando corresponda.
 
-### 9.7 Cambios de precio y de planes
+### 9.8 Cambios de precio y de planes
 
 Podemos cambiar los planes, los precios y lo que incluye cada plan. Un cambio de precio no afecta al periodo ya pagado, se avisa con antelación y, cuando las reglas de la tienda o la ley lo exijan, solo vale después de que lo aceptes. Si no estás de acuerdo, puedes cancelar antes de la renovación.
 
-### 9.8 Restaurar compras y otros dispositivos
+Puedes cambiar de plan en la pantalla de la suscripción de la app o en la tienda. La tienda calcula el importe del cambio según sus reglas.
 
-La suscripción vale para toda la app, con todos los perfiles, en cada dispositivo en el que tu cuenta de la tienda tenga la suscripción. En un dispositivo nuevo, usa la opción de restaurar compras. Una suscripción hecha en una tienda (Apple o Google) no pasa a la otra.
+### 9.9 Restaurar compras y otros dispositivos
+
+La suscripción está en tu cuenta de la tienda (tu Apple ID o tu cuenta de Google), no en la cuenta de Cascata. Vale en cada dispositivo donde esté esa cuenta de la tienda, con la regla de perfiles del plan en cada dispositivo. En un dispositivo nuevo, usa la opción de restaurar compras. Un plan Individual restaurado en un dispositivo que no sabe a qué perfil pertenece queda con el perfil en uso en ese momento. Una suscripción hecha en una tienda (Apple o Google) no pasa a la otra.
+
+### 9.10 Sin anuncios y sin compras sueltas
+
+Cascata no muestra anuncios y no vende monedas, vidas, objetos ni otras compras sueltas. El único pago es la suscripción.
 
 ---
 
@@ -260,15 +301,24 @@ Puedes mandarnos sugerencias, informes de problema y, en las versiones que tiene
 
 ---
 
-## 13. Videos y compartir
+## 13. Videos, Cascata Studio y compartir
 
-La app te permite grabar videos tocando y compartir videos y tarjetas de resultado. Puedes compartirlos para uso personal, por ejemplo en tus redes sociales. Si el video contiene una canción protegida por derechos de autor, la responsabilidad por los derechos sobre la obra y la grabación es **tuya**; revisa las reglas de la plataforma donde publiques. No grabes a otras personas sin su autorización (o la de su responsable, en el caso de niños).
+La app te permite crear videos de las canciones en **Cascata Studio**, grabar videos tocando (en algunas versiones) y compartir videos y tarjetas de resultado.
+
+- **Qué es tuyo y qué es nuestro.** Las elecciones que haces y la foto o el video tuyo que pongas de fondo siguen siendo tuyos. El video también lleva elementos de Cascata (la animación, las notas, las manos dibujadas, las plantillas, los efectos, la marca y, cuando corresponda, nuestro arreglo o edición de la canción), que siguen siendo nuestros.
+- **Licencia para publicar.** Te damos una licencia gratuita, no exclusiva y sin plazo para guardar, compartir y publicar los videos que exportes, en tus redes sociales y tus canales, incluidos los que tienen monetización de la propia plataforma (por ejemplo, los anuncios de YouTube). La licencia sigue valiendo para los videos ya exportados después de que termine la suscripción. No puedes vender los videos o las plantillas como producto aparte, usarlos para anunciar otra app o servicio de enseñanza musical, ni sugerir que Cascata patrocina o aprueba lo que publicas.
+- **Marca de agua.** Los videos hechos sin suscripción activa llevan la marca de Cascata en una esquina, y no se puede quitar, recortar ni ocultar. Con la suscripción, puedes quitarla de cada video.
+- **Derechos de la música.** Las canciones del catálogo son de dominio público o tienen licencias libres (sección 14.1). Algunas de esas licencias piden que des el crédito del autor al publicar; los créditos están en la app. Si el video tiene una canción que importaste u otra obra protegida, la responsabilidad por los derechos sobre la obra y la grabación es **tuya**, y la plataforma donde publiques puede bloquear el video o pasar sus ingresos al titular. Revisa las reglas de la plataforma.
+- **Personas en el video.** No grabes ni publiques a otras personas sin su autorización (o la de su responsable, en el caso de niños).
+- **No vemos tus videos.** Los videos se hacen y se guardan en el dispositivo y solo salen de él cuando los guardas en la galería o los compartes.
 
 ---
 
 ## 14. Nuestra propiedad intelectual
 
-La app, la marca y el nombre Cascata, el diseño, los textos, los iconos, los sonidos, el código, las clases y las lecciones creadas por nosotros pertenecen a WAYNER MAIA VITORINO o a nuestros licenciantes y están protegidos por la ley. Estos Términos no te transfieren ninguno de esos derechos, solo la licencia de uso de la sección 6. No puedes usar la marca ni el logotipo de Cascata sin nuestra autorización por escrito.
+La app, la marca y el nombre Cascata, el diseño, los textos, los iconos, los sonidos, el código, las clases y las lecciones creadas por nosotros pertenecen a WAYNER MAIA VITORINO o a nuestros licenciantes y están protegidos por la ley. Estos Términos no te transfieren ninguno de esos derechos, solo la licencia de uso de la sección 6 y la de publicar videos de la sección 13. No puedes usar la marca ni el logotipo de Cascata sin nuestra autorización por escrito, salvo la marca que ya viene en los videos exportados.
+
+Nos reservamos expresamente el uso de la app y de su contenido para la minería de textos y datos y para entrenar inteligencia artificial, incluso a efectos del art. 4 de la Directiva (UE) 2019/790. Ese uso depende de nuestra autorización por escrito.
 
 ### 14.1 Canciones del catálogo
 
@@ -280,9 +330,11 @@ El sonido de piano de la app usa grabaciones del **Upright Piano KW, del proyect
 
 ## 15. Profesor con IA
 
-La app ofrece un "profesor" basado en inteligencia artificial, que conversa contigo sobre tu práctica.
+La app ofrece un "profesor" basado en inteligencia artificial, que conversa contigo sobre tu práctica. Forma parte de Cascata Premium.
 
 - **Las respuestas las genera un ordenador y pueden ser erróneas, incompletas o inadecuadas.** Comprueba lo que sea importante.
+- **No entrenamos inteligencia artificial con tus datos.** Tu práctica, tus mensajes, tus grabaciones y lo que importas no se usan para entrenar ni ajustar ningún modelo, nuestro ni de otra empresa.
+- **Voces sintéticas.** Las narraciones de las clases y la voz del profesor son voces generadas por ordenador, no una persona hablándote en directo.
 - El profesor **no sustituye** a un profesor de música, ni a un consejo médico, fisioterapéutico, psicológico, jurídico o financiero.
 - No uses el profesor para decisiones que puedan afectar a tu salud, tu seguridad o tus derechos.
 - No escribas en el chat datos sensibles (por ejemplo, salud, documentos, contraseñas) ni datos de otras personas.
@@ -297,19 +349,19 @@ La app ofrece un "profesor" basado en inteligencia artificial, que conversa cont
 - **Micrófono:** si lo permites, la app usa el micrófono para reconocer, en tiempo real y en el propio dispositivo, las notas que tocas. El sonido de la práctica **no se graba ni se envía**. El micrófono solo graba cuando tú lo pides (un video, una opinión por voz o una grabación para importar).
 - **Teclado MIDI:** la app puede conectarse a un teclado por cable o Bluetooth para leer las notas tocadas.
 - **Notificaciones:** si lo permites, la app envía recordatorios de práctica y avisos de la propia app. Puedes desactivarlos en cualquier momento.
-- **Salud y seguridad:** haz pausas. Si sientes dolor, hormigueo o molestia al tocar, para y consulta a un profesional de la salud. Con auriculares, usa un volumen cómodo. Los niños deben practicar con un adulto cerca.
+- **Salud y seguridad:** tocar el piano es una actividad física ligera, pero repetitiva. Mantén una postura cómoda, haz pausas cada 20 o 30 minutos y aumenta el tiempo de estudio poco a poco. Los consejos de postura, de mano y de digitación de la app son orientaciones generales de enseñanza, no una evaluación ni un tratamiento de salud. **Si sientes dolor, hormigueo, entumecimiento o un cansancio que no pasa, para y consulta a un profesional de la salud.** Con auriculares, usa un volumen cómodo y da pausas a los oídos. Los niños deben practicar con un adulto cerca, que compruebe que el soporte del dispositivo, el instrumento y la banqueta estén firmes y a la altura correcta. No uses la app mientras conduces o caminas.
 
 ---
 
 ## 17. Servicios y contenidos de terceros
 
-Algunas funciones dependen de servicios de otras empresas, como las tiendas de Apple y Google, el inicio de sesión de Google, Hugging Face (descargas de los modelos), el proveedor de la nube que procesa la música importada, los sitios de donde vienen los enlaces y Anthropic, si usas tu clave. No controlamos esos servicios y no respondemos por su contenido, su disponibilidad ni sus prácticas. Su uso sigue los términos y las políticas de cada uno.
+Algunas funciones dependen de servicios de otras empresas, como las tiendas de Apple y Google, el inicio de sesión de Google, Hugging Face (descargas de los modelos), el proveedor de la nube que procesa la música importada, los sitios de donde vienen los enlaces, las redes donde publicas tus videos, Cloudflare (que aloja el sitio cascata.pro) y Anthropic, si usas tu clave. No controlamos esos servicios y no respondemos por su contenido, su disponibilidad ni sus prácticas. Su uso sigue los términos y las políticas de cada uno.
 
 ---
 
 ## 18. Disponibilidad y cambios en la app
 
-Trabajamos para mantener la app funcionando, pero puede tener fallos, quedar fuera de servicio o cambiar. Podemos añadir, cambiar o quitar funciones, clases y canciones, y corregir errores en cualquier momento. Si un cambio quita algo esencial de lo que contrataste, te avisaremos antes y podrás cancelar, con reembolso proporcional cuando la ley lo exija.
+Trabajamos para mantener la app funcionando, pero puede tener fallos, quedar fuera de servicio o cambiar. Podemos añadir, cambiar o quitar funciones, clases y canciones, y corregir errores en cualquier momento. Si un cambio quita algo central de lo que tienes contratado (la ruta de clases, el reconocimiento de las notas por el micrófono o el teclado MIDI, o tu progreso), te avisaremos en la app con al menos **30 días** de antelación, salvo cuando la ley, una orden de una autoridad o la seguridad exijan un cambio inmediato. En ese caso, puedes cancelar y recibir el importe proporcional al periodo pagado y no usado.
 
 La app necesita un dispositivo y un sistema compatibles. Algunas funciones, como el profesor en el dispositivo, exigen dispositivos con más memoria.
 
@@ -345,13 +397,19 @@ Puedes dejar de usar la app y eliminar la cuenta cuando quieras.
 
 Podemos suspender o terminar tu acceso, total o parcialmente, si incumples estos Términos de forma grave o reiterada, si la ley lo exige o si hay riesgo para otras personas o para el servicio. Cuando sea posible, te avisaremos antes y explicaremos el motivo. Si la terminación no es culpa tuya, devolveremos el importe proporcional al periodo pagado y no usado.
 
-Las secciones que, por su naturaleza, deben seguir vigentes después de la terminación (como 10.4 a 10.6, 14, 19 a 21 y 24) siguen vigentes.
+Las secciones que, por su naturaleza, deben seguir vigentes después de la terminación (como 10.4 a 10.7, 11, 13, 14, 19 a 21, 24 y 25) siguen vigentes.
 
 ---
 
 ## 23. Cambios en estos Términos
 
-Podemos actualizar estos Términos cuando cambien la app o la ley. La versión vigente está siempre en la app (Ajustes > Acerca de) y en la página pública de Cascata. Si el cambio es relevante, te avisaremos en la app con al menos 15 días de antelación y, cuando la ley lo exija, te pediremos que lo aceptes. Si sigues usando la app después de que el cambio entre en vigor, se te aplica. Si no estás de acuerdo, puedes cancelar la suscripción y eliminar la cuenta; si el cambio quita algo esencial de lo que ya pagaste, devolveremos el importe proporcional.
+Podemos actualizar estos Términos cuando cambien la app o la ley. La versión vigente está siempre en la app (Ajustes > Acerca de) y en la página pública de Cascata, con la fecha de la última actualización.
+
+- **Los cambios pequeños** (correcciones, textos más claros, funciones nuevas que no te quitan nada) valen cuando se publican.
+- **Los cambios relevantes** (que reduzcan tus derechos, aumenten tus obligaciones o cambien lo que incluye la suscripción) se avisarán en la app con al menos **30 días** de antelación y, cuando la ley lo exija, solo valdrán si los aceptas.
+- Si no estás de acuerdo con un cambio relevante, puedes cancelar la suscripción y eliminar la cuenta antes de que entre en vigor; si el cambio quita algo central de lo que ya pagaste, devolveremos el importe proporcional al periodo no usado.
+
+Ningún cambio vale hacia atrás, sobre hechos ocurridos antes de él.
 
 ---
 

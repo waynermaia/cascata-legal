@@ -1,6 +1,6 @@
 # Termos de Uso do Cascata
 
-**Versão:** 3.0 · **Última atualização:** 1º de dezembro de 2026
+**Versão:** 3.1 · **Última atualização:** 6 de dezembro de 2026
 
 Estes Termos são o contrato entre você e o Cascata para o uso do app e do site cascata.pro. A Política de Privacidade faz parte deles e explica o que fazemos com os seus dados. Leia os dois antes de usar o app. Se algo não ficar claro, escreva para contato@cascata.pro.
 
@@ -10,7 +10,7 @@ Estes Termos são o contrato entre você e o Cascata para o uso do app e do site
 
 Este resumo não substitui o texto completo, mas destaca os pontos que mais pesam para você:
 
-- **A primeira aula é grátis.** O resto é do Cascata Premium, uma assinatura cobrada pela Apple ou pelo Google (seção 9).
+- **A primeira aula é grátis**, e os vídeos do Cascata Studio com as músicas do catálogo também (com a marca d'água). O resto é do Cascata Premium, uma assinatura cobrada pela Apple ou pelo Google (seção 9).
 - **A assinatura renova sozinha** até você cancelar na loja, pelo menos 24 horas antes do fim do período. O teste grátis do plano anual vira cobrança se você não cancelar a tempo (seções 9.4 e 9.5).
 - **Você pode desistir em 7 dias** e receber de volta o que pagou, como manda o Código de Defesa do Consumidor (seção 9.7).
 - **O que você importa ou publica é responsabilidade sua.** Use só música que você tem direito de usar (seções 10 e 13).
@@ -111,7 +111,7 @@ Professores de música podem usar o Cascata como apoio nas aulas e indicá-lo ao
 
 O Cascata é grátis para baixar. Sem assinatura, você pode explorar o app (a tela inicial, os cursos, a lista de músicas e os ajustes) e fazer **a primeira aula** da trilha, inteira.
 
-Todo o resto é do **Cascata Premium**: as outras aulas, as músicas do catálogo, a música escolhida estudada por partes, os jogos, a teoria, a leitura de partitura, a importação, o professor e o Cascata Studio. O app mostra o que pede a assinatura antes de você tocar. Sem a assinatura, nada do que você já tocou fica aberto, mas o seu progresso fica guardado e volta quando você assinar.
+Todo o resto é do **Cascata Premium**: as outras aulas, as músicas do catálogo, a música escolhida estudada por partes, os jogos, a teoria, a leitura de partitura, a importação e o professor. No **Cascata Studio**, criar vídeos das músicas do catálogo é grátis, com a marca d'água (seção 13); vídeos de músicas que você importou pedem a assinatura. O app mostra o que pede a assinatura antes de você tocar. Sem a assinatura, nada do que você já tocou fica aberto, mas o seu progresso fica guardado e volta quando você assinar.
 
 ### 9.2 Planos
 

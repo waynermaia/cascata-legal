@@ -1,6 +1,6 @@
 # Cascata Terms of Use
 
-**Version:** 3.0 · **Last updated:** December 1, 2026
+**Version:** 3.1 · **Last updated:** December 6, 2026
 
 These Terms are the contract between you and Cascata for the use of the app and of the cascata.pro website. The Privacy Policy is part of them and explains what we do with your data. Read both before using the app. If anything is unclear, write to contato@cascata.pro.
 
@@ -10,7 +10,7 @@ These Terms are the contract between you and Cascata for the use of the app and 
 
 This summary does not replace the full text, but it highlights the points that matter most to you:
 
-- **The first lesson is free.** The rest is Cascata Premium, a subscription billed by Apple or Google (section 9).
+- **The first lesson is free**, and so are Cascata Studio videos of the catalogue songs (with the watermark). The rest is Cascata Premium, a subscription billed by Apple or Google (section 9).
 - **The subscription renews automatically** until you cancel in the store, at least 24 hours before the period ends. The free trial of the yearly plan turns into a charge if you do not cancel in time (sections 9.4 and 9.5).
 - **You may withdraw within 7 days** and get back what you paid, as Brazil's Consumer Defence Code provides (section 9.7).
 - **What you import or publish is your responsibility.** Only use music you have the right to use (sections 10 and 13).
@@ -111,7 +111,7 @@ Music teachers may use Cascata to support their lessons and recommend it to stud
 
 Cascata is free to download. Without a subscription, you can look around the app (the home screen, the courses, the song list and the settings) and play **the first lesson** of the path, in full.
 
-Everything else is **Cascata Premium**: the other lessons, the catalogue songs, the chosen song studied part by part, the games, the theory, sheet-music reading, importing, the teacher and Cascata Studio. The app shows what needs the subscription before you play. Without the subscription, nothing you already played stays open, but your progress is kept and comes back when you subscribe.
+Everything else is **Cascata Premium**: the other lessons, the catalogue songs, the chosen song studied part by part, the games, the theory, sheet-music reading, importing and the teacher. In **Cascata Studio**, making videos of the catalogue songs is free, with the watermark (section 13); videos of songs you imported need the subscription. The app shows what needs the subscription before you play. Without the subscription, nothing you already played stays open, but your progress is kept and comes back when you subscribe.
 
 ### 9.2 Plans
 

@@ -1,6 +1,6 @@
 # Política de Privacidade do Cascata
 
-**Versão:** 3.0 · **Última atualização:** 1º de dezembro de 2026
+**Versão:** 3.1 · **Última atualização:** 7 de dezembro de 2026
 
 Esta política explica que dados pessoais o app Cascata e o site cascata.pro tratam, de onde eles vêm, para que servem, com quem são compartilhados, por quanto tempo ficam guardados e como você exerce os seus direitos. Ela vale junto com os Termos de Uso do Cascata.
 
@@ -73,7 +73,8 @@ Algumas funções só existem em certas versões do app ou ficam em **Ajustes > 
 - **Quais dados:**
   - **eventos de uso:** o que você faz no app, como abrir o app, ver uma tela, começar ou terminar uma prática (com a música, as mãos, o andamento, o modo, a precisão, as estrelas, a duração e as notas erradas), avançar na trilha, mudar um ajuste ou o idioma, cumprir um desafio, compartilhar um resultado, importar uma música (só o tipo e se deu certo), ver a oferta da assinatura e assinar (qual plano). Dos perfis, só o número de perfis criados, trocados ou apagados;
   - **identificador da instalação:** um código aleatório criado pelo app na primeira abertura. Não é o identificador de publicidade do aparelho;
-  - **dados técnicos:** versão do app, sistema e versão, idioma, grupos de teste A/B, recursos ligados e mensagens técnicas curtas quando a sincronização falha;
+  - **dados técnicos:** versão do app, sistema e versão, modelo do aparelho (por exemplo, "Galaxy S9") e se é celular ou tablet, idioma, o país escolhido nos ajustes do aparelho (não é a sua localização), grupos de teste A/B, recursos ligados, quanto tempo o app ficou aberto e mensagens técnicas curtas quando a sincronização falha;
+  - **origem da instalação (Android):** uma vez, de onde veio a instalação segundo o Google Play (por exemplo, "youtube" ou "organic"), só os campos de campanha do link;
   - **ligação com a conta:** se você entrar na conta, o identificador da conta passa a ser ligado ao identificador da instalação;
   - **endereço IP:** chega com a conexão. O app pede ao serviço de estatísticas que **não deduza a sua localização** a partir dele.
 - **O que não enviamos:** nome do perfil, idade, e-mail, telefone, o texto que você digita, a conversa com o professor, links, títulos de músicas importadas por link, áudio e localização. Uma música importada aparece nos eventos só como "imported", sem o nome do arquivo.

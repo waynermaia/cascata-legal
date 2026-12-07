@@ -1,6 +1,6 @@
 # Cascata Privacy Policy
 
-**Version:** 3.0 · **Last updated:** December 1, 2026
+**Version:** 3.1 · **Last updated:** December 7, 2026
 
 This policy explains what personal data the Cascata app and the cascata.pro website handle, where it comes from, what it is for, who it is shared with, how long it is kept and how you exercise your rights. It applies together with the Cascata Terms of Use.
 
@@ -73,7 +73,8 @@ Some features exist only in certain versions of the app, or sit under **Settings
 - **What data:**
   - **usage events:** what you do in the app, such as opening the app, viewing a screen, starting or finishing a practice (with the song, hands, tempo, mode, accuracy, stars, duration and wrong notes), moving along the path, changing a setting or the language, completing a challenge, sharing a result, importing a song (only the kind and whether it worked), seeing the subscription offer and subscribing (which plan). Of profiles, only the number of profiles created, switched or deleted;
   - **install identifier:** a random code the app creates the first time it opens. It is not the device's advertising identifier;
-  - **technical data:** app version, operating system and version, language, A/B test groups, features turned on and short technical messages when sync fails;
+  - **technical data:** app version, operating system and version, device model (for example, "Galaxy S9") and whether it is a phone or a tablet, language, the country chosen in the device settings (not your location), A/B test groups, features turned on, how long the app stayed open and short technical messages when sync fails;
+  - **install source (Android):** once, where the install came from according to Google Play (for example, "youtube" or "organic"), only the campaign fields of the link;
   - **link to the account:** if you sign in, the account identifier is linked to the install identifier;
   - **IP address:** it arrives with the connection. The app asks the statistics service **not to infer your location** from it.
 - **What we do not send:** profile name, age, e-mail, phone number, the text you type, the conversation with the teacher, links, titles of songs imported by link, audio and location. An imported song appears in events only as "imported", without the file name.

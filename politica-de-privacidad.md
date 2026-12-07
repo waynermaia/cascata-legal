@@ -2,7 +2,7 @@
 
 # Política de Privacidad de Cascata
 
-**Versión:** 3.0 · **Última actualización:** 1 de diciembre de 2026
+**Versión:** 3.1 · **Última actualización:** 7 de diciembre de 2026
 
 Esta política explica qué datos personales tratan la app Cascata y el sitio cascata.pro, de dónde vienen, para qué sirven, con quién se comparten, cuánto tiempo se guardan y cómo ejerces tus derechos. Se aplica junto con los Términos de Uso de Cascata.
 
@@ -75,7 +75,8 @@ Algunas funciones solo existen en ciertas versiones de la app o están en **Ajus
 - **Qué datos:**
   - **eventos de uso:** lo que haces en la app, como abrir la app, ver una pantalla, empezar o terminar una práctica (con la canción, las manos, el tempo, el modo, la precisión, las estrellas, la duración y las notas falladas), avanzar en la ruta, cambiar un ajuste o el idioma, cumplir un desafío, compartir un resultado, importar una canción (solo el tipo y si funcionó), ver la oferta de la suscripción y suscribirte (qué plan). De los perfiles, solo el número de perfiles creados, cambiados o borrados;
   - **identificador de instalación:** un código aleatorio que la app crea la primera vez que se abre. No es el identificador de publicidad del dispositivo;
-  - **datos técnicos:** versión de la app, sistema y versión, idioma, grupos de prueba A/B, funciones activadas y mensajes técnicos cortos cuando falla la sincronización;
+  - **datos técnicos:** versión de la app, sistema y versión, modelo del dispositivo (por ejemplo, "Galaxy S9") y si es teléfono o tableta, idioma, el país elegido en los ajustes del dispositivo (no es tu ubicación), grupos de prueba A/B, funciones activadas, cuánto tiempo estuvo abierta la app y mensajes técnicos cortos cuando falla la sincronización;
+  - **origen de la instalación (Android):** una vez, de dónde vino la instalación según Google Play (por ejemplo, "youtube" u "organic"), solo los campos de campaña del enlace;
   - **vínculo con la cuenta:** si inicias sesión, el identificador de la cuenta queda vinculado al identificador de instalación;
   - **dirección IP:** llega con la conexión. La app pide al servicio de estadísticas que **no deduzca tu ubicación** a partir de ella.
 - **Lo que no enviamos:** nombre del perfil, edad, correo, teléfono, el texto que escribes, la conversación con el profesor, enlaces, títulos de canciones importadas por enlace, audio y ubicación. Una canción importada aparece en los eventos solo como "imported", sin el nombre del archivo.

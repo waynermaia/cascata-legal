@@ -1,6 +1,6 @@
 # Cascata Terms of Use
 
-**Version:** 3.1 · **Last updated:** December 6, 2026
+**Version:** 3.1 · **Last updated:** December 22, 2026
 
 These Terms are the contract between you and Cascata for the use of the app and of the cascata.pro website. The Privacy Policy is part of them and explains what we do with your data. Read both before using the app. If anything is unclear, write to contato@cascata.pro.
 
@@ -69,7 +69,7 @@ If you wish, you can sign in with your Google account to keep your progress and 
 - Keep your account information correct and your access secure. Do not share your login.
 - You are responsible for what is done with your account.
 - If you think someone used your account without permission, sign out in the app, change your Google account password and tell us at contato@cascata.pro.
-- You can delete the account at any time under **Settings > Account > Delete account**, or ask by e-mail.
+- You can delete the account at any time under **Settings > Account > Delete all my data and my account**, or ask by e-mail.
 
 ---
 

@@ -1,6 +1,6 @@
 # Cascata Privacy Policy
 
-**Version:** 3.1 · **Last updated:** December 7, 2026
+**Version:** 3.1 · **Last updated:** December 22, 2026
 
 This policy explains what personal data the Cascata app and the cascata.pro website handle, where it comes from, what it is for, who it is shared with, how long it is kept and how you exercise your rights. It applies together with the Cascata Terms of Use.
 
@@ -233,7 +233,7 @@ You (or the parent or guardian, for children and teenagers) may, at any time and
 - **Correct or delete a profile:** Settings > Family. Deleting a profile deletes its path, progress and settings on the device and, if you signed in, also in the synced copy.
 - **Delete the downloaded teacher and voice:** Settings > On-device teacher.
 - **Withdraw permissions** (microphone, camera, Bluetooth, notifications): in the device settings.
-- **Delete the account:** Settings > Account > Delete account. The account and the synced progress are erased at once, and the app opens a pre-filled e-mail to us with the install identifier, so we can also delete the statistics.
+- **Delete the account:** Settings > Account > Delete all my data and my account. The account and the synced progress are erased at once, and the app opens a pre-filled e-mail to us with the install identifier, so we can also delete the statistics.
 - **Delete the data on the device:** clear the app's data in the system settings or uninstall the app.
 
 ### By e-mail

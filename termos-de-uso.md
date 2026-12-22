@@ -1,6 +1,6 @@
 # Termos de Uso do Cascata
 
-**Versão:** 3.1 · **Última atualização:** 6 de dezembro de 2026
+**Versão:** 3.1 · **Última atualização:** 22 de dezembro de 2026
 
 Estes Termos são o contrato entre você e o Cascata para o uso do app e do site cascata.pro. A Política de Privacidade faz parte deles e explica o que fazemos com os seus dados. Leia os dois antes de usar o app. Se algo não ficar claro, escreva para contato@cascata.pro.
 
@@ -69,7 +69,7 @@ Se quiser, você pode entrar com a sua conta Google para guardar o progresso e l
 - Mantenha as informações da conta corretas e o acesso seguro. Não compartilhe o seu login.
 - Você responde pelo que for feito com a sua conta.
 - Se achar que alguém usou a sua conta sem permissão, saia da conta no app, troque a senha da conta Google e nos avise em contato@cascata.pro.
-- Você pode excluir a conta a qualquer momento em **Ajustes > Conta > Excluir conta**, ou pedir por e-mail.
+- Você pode excluir a conta a qualquer momento em **Ajustes > Conta > Apagar todos os meus dados e a minha conta**, ou pedir por e-mail.
 
 ---
 

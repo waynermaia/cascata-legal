@@ -2,7 +2,7 @@
 
 # Política de Privacidad de Cascata
 
-**Versión:** 3.1 · **Última actualización:** 7 de diciembre de 2026
+**Versión:** 3.1 · **Última actualización:** 22 de diciembre de 2026
 
 Esta política explica qué datos personales tratan la app Cascata y el sitio cascata.pro, de dónde vienen, para qué sirven, con quién se comparten, cuánto tiempo se guardan y cómo ejerces tus derechos. Se aplica junto con los Términos de Uso de Cascata.
 
@@ -235,7 +235,7 @@ Tú (o el padre, la madre o el tutor, en el caso de niños y adolescentes) puede
 - **Corregir o borrar un perfil:** Ajustes > Familia. Borrar un perfil borra su ruta, su progreso y sus ajustes en el dispositivo y, si iniciaste sesión, también en la copia sincronizada.
 - **Borrar el profesor y la voz descargados:** Ajustes > Profesor en el dispositivo.
 - **Retirar permisos** (micrófono, cámara, Bluetooth, notificaciones): en los ajustes del dispositivo.
-- **Eliminar la cuenta:** Ajustes > Cuenta > Eliminar cuenta. La cuenta y el progreso sincronizado se borran en el acto, y la app abre un correo listo para nosotros con el identificador de instalación, para que borremos también las estadísticas.
+- **Eliminar la cuenta:** Ajustes > Cuenta > Borrar todos mis datos y mi cuenta. La cuenta y el progreso sincronizado se borran en el acto, y la app abre un correo listo para nosotros con el identificador de instalación, para que borremos también las estadísticas.
 - **Borrar los datos del dispositivo:** borra los datos de la app en los ajustes del sistema o desinstala la app.
 
 ### Por correo

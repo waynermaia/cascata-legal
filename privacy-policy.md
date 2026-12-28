@@ -1,6 +1,6 @@
 # Cascata Privacy Policy
 
-**Version:** 3.1 · **Last updated:** December 22, 2026
+**Version:** 3.2 · **Last updated:** December 28, 2026
 
 This policy explains what personal data the Cascata app and the cascata.pro website handle, where it comes from, what it is for, who it is shared with, how long it is kept and how you exercise your rights. It applies together with the Cascata Terms of Use.
 
@@ -10,7 +10,7 @@ Giving data is always your choice. Some features, however, do not work without i
 
 ## Summary
 
-- Profiles and progress stay **on your device**. If you sign in with Google, they are also kept in your account so they reach your other devices.
+- Profiles and progress stay **on your device**. If you sign in with Google or Apple, they are also kept in your account so they reach your other devices.
 - The **microphone** is used to recognise notes, **on the device and in real time**. Practice sound is not recorded or sent. The exceptions are things you ask for yourself: recording a video, sending spoken feedback about a lesson or importing a recording.
 - We send **usage statistics** tied to a random install code, **without your name, e-mail, age, typed text or location**. You can turn this off in Settings.
 - The **teacher** and the **natural voice** run **on the device itself**. The conversation only leaves the phone if you turn on, in the Lab, the teacher through the API with your own Anthropic key.
@@ -59,10 +59,10 @@ Some features exist only in certain versions of the app, or sit under **Settings
 
 ### 2.3 Account and sync (optional)
 
-- **Account data:** if you sign in with Google, we receive from Google the account identifier, name, e-mail and the address of the account photo. Today Google is the only way to sign in.
-- **Synced data:** one document per account with the profiles (name, age, avatar and first answers), each profile's progress and settings (section 2.2, without the files), XP, time practised, goals and challenges. Progress stores each song's identifier; for an imported MIDI or MusicXML file, that identifier contains the file name. We do not sync audio, videos, music files, keys, the conversation with the teacher, or the name and e-mail of the Google account.
+- **Account data:** if you sign in with Google, we receive from Google the account identifier, name, e-mail and the address of the account photo. If you sign in with Apple (iPhone and iPad only), we receive from Apple the account identifier, the name you confirm and the e-mail, which may be an Apple relay address if you choose to hide yours. Apple does not give us a photo. Today these are the two ways to sign in; on Android, only Google.
+- **Synced data:** one document per account with the profiles (name, age, avatar and first answers), each profile's progress and settings (section 2.2, without the files), XP, time practised, goals and challenges. Progress stores each song's identifier; for an imported MIDI or MusicXML file, that identifier contains the file name. We do not sync audio, videos, music files, keys, the conversation with the teacher, or the name and e-mail of the Google or Apple account.
 - **Website quiz answers:** if you answer the quiz on cascata.pro and create the account at the end of it, the answers are kept in your account: name, age, piano experience, whether you have a piano and which instrument, whether you plan to get one, how you heard of Cascata, motivations, goals, days per week and minutes per day of practice, the first song, how many people at home want to play and any free text you write. When you sign in to the app with the same account and choose the option for having taken the quiz on the website, the app reads the answers to fill in the start and only asks what is missing. The app does not use the number of people at home or the free text.
-- **Where it comes from:** from Google, at sign-in, from the website quiz and from your use of the app.
+- **Where it comes from:** from Google or Apple, at sign-in, from the website quiz and from your use of the app.
 - **What for:** creating and keeping the account, taking your progress to the other devices you sign in on and starting the app with the answers you already gave on the website.
 - **Legal basis:** performance of a contract; for the quiz answers, steps prior to the contract, at your request (art. 7, V).
 - **Where it is kept:** the account in Firebase Authentication (Google, USA); the synced document and the quiz answers in Cloud Firestore (Google), in São Paulo, Brazil. Only you, signed in to your account, can read these documents. On the device, the access tokens are kept in the iPhone Keychain, on this device only (they do not go into backups restored on another device), or encrypted by the Android Keystore (Android). The account photo is loaded straight from Google's servers.
@@ -168,7 +168,7 @@ The cascata.pro website is built and hosted on the **Lume** platform (Autobuilde
 
 - **From you:** when you create a profile, answer the first questions, write a report, record feedback, import a song or send us an e-mail.
 - **Automatically:** through your use of the app, with the permissions you gave (microphone, camera, Bluetooth, notifications) and through usage statistics.
-- **From other companies:** from Google, when you sign in with your Google account; from Apple or Google, about your subscription; and from the sites the imported links come from (title and cover).
+- **From other companies:** from Google or Apple, when you sign in with an account of theirs, and also about your subscription; and from the sites the imported links come from (title and cover).
 - **From the website:** when you join the waiting list, answer the quiz or create the account at the end of it.
 
 ---
@@ -179,7 +179,7 @@ The cascata.pro website is built and hosted on the **Lume** platform (Autobuilde
 - The **cascata.pro website** uses no cookies, ad tools or third-party statistics. It keeps in the browser (local storage) only what section 2.12 describes, and Google sign-in on the quiz keeps in the browser what it needs to keep you signed in. Cloudflare may use strictly necessary security cookies against bots and attacks. The legal pages are on GitHub Pages, which receives the IP address of whoever opens them, under GitHub's rules.
 - The app **has no advertising, marketing attribution or social media SDK.**
 - Other companies' services that the app uses and that receive data:
-  - **sign-in:** Google Sign-In (iPhone), Credential Manager and Google Play services (Android), and Firebase Authentication;
+  - **sign-in:** Google Sign-In and Sign in with Apple (iPhone), Credential Manager and Google Play services (Android), and Firebase Authentication;
   - **sync:** Cloud Firestore (Google);
   - **statistics:** PostHog, called directly through its API, without an SDK;
   - **purchases:** StoreKit (Apple) and Google Play Billing (Google);
@@ -277,7 +277,7 @@ The synced document and the lesson server are in Brazil.
 - On Android, the app's data is excluded from Google backup. On iPhone, iCloud may include the app's data in the backups you turned on; those backups are made by Apple, under your account.
 - The teacher and voice files are checked against a digital fingerprint (SHA-256) after download.
 - We give access to data only to those who need it and require the same of our processors.
-- If you think someone got into your account, sign out in the app, change your Google account password and tell us at contato@cascata.pro.
+- If you think someone got into your account, sign out in the app, change the password of the Google or Apple account you sign in with and tell us at contato@cascata.pro.
 - No system is completely secure. If there is an incident that may bring you relevant risk or harm, we will notify you and the ANPD, as the law requires.
 
 ---

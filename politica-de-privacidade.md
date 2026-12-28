@@ -1,6 +1,6 @@
 # Política de Privacidade do Cascata
 
-**Versão:** 3.1 · **Última atualização:** 22 de dezembro de 2026
+**Versão:** 3.2 · **Última atualização:** 28 de dezembro de 2026
 
 Esta política explica que dados pessoais o app Cascata e o site cascata.pro tratam, de onde eles vêm, para que servem, com quem são compartilhados, por quanto tempo ficam guardados e como você exerce os seus direitos. Ela vale junto com os Termos de Uso do Cascata.
 
@@ -10,7 +10,7 @@ Dar dados é sempre uma escolha sua. Algumas funções, porém, não funcionam s
 
 ## Resumo
 
-- Os perfis e o progresso ficam **no seu aparelho**. Se você entrar com o Google, eles também ficam guardados na sua conta, para chegar aos seus outros aparelhos.
+- Os perfis e o progresso ficam **no seu aparelho**. Se você entrar com o Google ou com a Apple, eles também ficam guardados na sua conta, para chegar aos seus outros aparelhos.
 - O **microfone** serve para reconhecer as notas, **no aparelho e na hora**. O som da prática não é gravado nem enviado. As exceções são coisas que você mesmo pede: gravar um vídeo, mandar um retorno por voz sobre a aula ou importar uma gravação.
 - Enviamos **estatísticas de uso** ligadas a um código aleatório da instalação, **sem nome, e-mail, idade, texto digitado ou localização**. Dá para desligar em Ajustes.
 - O **professor** e a **voz natural** funcionam **no próprio aparelho**. A conversa só sai do telefone se você ligar, no Laboratório, o professor pela API com a sua própria chave da Anthropic.
@@ -59,10 +59,10 @@ Algumas funções só existem em certas versões do app ou ficam em **Ajustes > 
 
 ### 2.3 Conta e sincronização (opcional)
 
-- **Quais dados da conta:** se você entrar com o Google, recebemos do Google o identificador da conta, o nome, o e-mail e o endereço da foto da conta. Hoje o Google é a única forma de entrar.
-- **Quais dados sincronizados:** um documento por conta com os perfis (nome, idade, avatar e respostas do início), o progresso e os ajustes de cada perfil (seção 2.2, sem os arquivos), XP, tempo praticado, metas e desafios. O progresso guarda o identificador de cada música; para um arquivo MIDI ou MusicXML importado, esse identificador contém o nome do arquivo. Não sincronizamos áudio, vídeos, arquivos de música, chaves, a conversa com o professor nem o nome e o e-mail da conta Google.
+- **Quais dados da conta:** se você entrar com o Google, recebemos do Google o identificador da conta, o nome, o e-mail e o endereço da foto da conta. Se você entrar com a Apple (só no iPhone e no iPad), recebemos da Apple o identificador da conta, o nome que você confirmar e o e-mail, que pode ser um endereço de encaminhamento da Apple, se você preferir esconder o seu. A Apple não nos passa foto. Hoje essas são as duas formas de entrar; no Android, só a do Google.
+- **Quais dados sincronizados:** um documento por conta com os perfis (nome, idade, avatar e respostas do início), o progresso e os ajustes de cada perfil (seção 2.2, sem os arquivos), XP, tempo praticado, metas e desafios. O progresso guarda o identificador de cada música; para um arquivo MIDI ou MusicXML importado, esse identificador contém o nome do arquivo. Não sincronizamos áudio, vídeos, arquivos de música, chaves, a conversa com o professor nem o nome e o e-mail da conta Google ou da conta da Apple.
 - **Respostas do questionário do site:** se você responde ao questionário em cascata.pro e cria a conta no fim dele, as respostas ficam guardadas na sua conta: nome, idade, experiência com piano, se tem piano e qual instrumento, se pretende ter um, como conheceu o Cascata, motivações, objetivos, dias por semana e minutos por dia de estudo, a primeira música, quantas pessoas da casa querem tocar e o texto livre que você escrever. Quando você entra no app com a mesma conta e escolhe "Já fiz o teste no site", o app lê as respostas para preencher o início e só pergunta o que falta. O app não usa as pessoas da casa nem o texto livre.
-- **De onde vêm:** do Google, no login, do questionário do site e do seu uso do app.
+- **De onde vêm:** do Google ou da Apple, no login, do questionário do site e do seu uso do app.
 - **Para quê:** criar e manter a conta, levar o progresso para os outros aparelhos em que você entrar e começar o app com as respostas que você já deu no site.
 - **Base legal:** execução do contrato; para as respostas do questionário, procedimentos preliminares ao contrato, a seu pedido (art. 7º, V).
 - **Onde ficam:** a conta no Firebase Authentication (Google, EUA); o documento sincronizado e as respostas do questionário no Cloud Firestore (Google), em São Paulo, Brasil. Só você, conectado à sua conta, consegue ler esses documentos. No aparelho, as chaves de acesso ficam no Keychain do iPhone, só neste aparelho (não vão para backups restaurados em outro aparelho), ou cifradas pelo Android Keystore (Android). A foto da conta é carregada direto dos servidores do Google.
@@ -168,7 +168,7 @@ O site cascata.pro é feito e hospedado na plataforma **Lume** (Autobuilder), qu
 
 - **De você:** quando você cria um perfil, responde às perguntas do início, escreve um relato, grava um retorno, importa uma música ou nos manda um e-mail.
 - **Automaticamente:** pelo uso do app, com as permissões que você deu (microfone, câmera, Bluetooth, notificações) e pelas estatísticas de uso.
-- **De outras empresas:** do Google, quando você entra com a conta Google; da Apple ou do Google, sobre a sua assinatura; e dos sites de onde vêm os links que você importa (título e capa).
+- **De outras empresas:** do Google ou da Apple, quando você entra com a conta de um deles, e também sobre a sua assinatura; e dos sites de onde vêm os links que você importa (título e capa).
 - **Do site:** quando você entra na lista de espera, responde ao questionário ou cria a conta no fim dele.
 
 ---
@@ -179,7 +179,7 @@ O site cascata.pro é feito e hospedado na plataforma **Lume** (Autobuilder), qu
 - O **site cascata.pro** não usa cookies, ferramentas de anúncio nem estatísticas de outras empresas. Ele guarda no navegador (armazenamento local) só o que a seção 2.12 descreve, e o login do Google no questionário guarda no navegador o necessário para manter você conectado. A Cloudflare pode usar cookies estritamente necessários de segurança, contra robôs e ataques. As páginas legais ficam no GitHub Pages, que recebe o endereço IP de quem as abre, pelas regras do GitHub.
 - O app **não tem SDK de publicidade, de atribuição de marketing nem de redes sociais.**
 - Serviços de outras empresas que o app usa e que recebem dados:
-  - **login:** Google Sign-In (iPhone), Credential Manager e Google Play services (Android), e Firebase Authentication;
+  - **login:** Google Sign-In e Iniciar sessão com a Apple (iPhone), Credential Manager e Google Play services (Android), e Firebase Authentication;
   - **sincronização:** Cloud Firestore (Google);
   - **estatísticas:** PostHog, chamado direto pela API, sem SDK;
   - **compras:** StoreKit (Apple) e Google Play Billing (Google);
@@ -277,7 +277,7 @@ O documento sincronizado e o servidor de lições ficam no Brasil.
 - No Android, os dados do app ficam fora do backup do Google. No iPhone, o iCloud pode incluir os dados do app nas cópias de segurança que você ativou; essas cópias são feitas pela Apple, sob a sua conta.
 - Os arquivos do professor e da voz são conferidos por assinatura digital (SHA-256) depois do download.
 - Damos acesso aos dados só a quem precisa e exigimos o mesmo dos operadores.
-- Se você achar que alguém entrou na sua conta, saia da conta no app, troque a senha da sua conta Google e nos avise em contato@cascata.pro.
+- Se você achar que alguém entrou na sua conta, saia da conta no app, troque a senha da sua conta Google ou da Apple, a que você usa para entrar, e nos avise em contato@cascata.pro.
 - Nenhum sistema é totalmente seguro. Se houver um incidente que possa trazer risco ou dano relevante, avisaremos você e a ANPD, como manda a lei.
 
 ---

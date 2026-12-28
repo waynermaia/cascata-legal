@@ -2,7 +2,7 @@
 
 # Política de Privacidad de Cascata
 
-**Versión:** 3.1 · **Última actualización:** 22 de diciembre de 2026
+**Versión:** 3.2 · **Última actualización:** 28 de diciembre de 2026
 
 Esta política explica qué datos personales tratan la app Cascata y el sitio cascata.pro, de dónde vienen, para qué sirven, con quién se comparten, cuánto tiempo se guardan y cómo ejerces tus derechos. Se aplica junto con los Términos de Uso de Cascata.
 
@@ -12,7 +12,7 @@ Dar datos siempre es tu elección. Algunas funciones, sin embargo, no funcionan 
 
 ## Resumen
 
-- Los perfiles y el progreso se quedan **en tu dispositivo**. Si inicias sesión con Google, también se guardan en tu cuenta para llegar a tus otros dispositivos.
+- Los perfiles y el progreso se quedan **en tu dispositivo**. Si inicias sesión con Google o con Apple, también se guardan en tu cuenta para llegar a tus otros dispositivos.
 - El **micrófono** sirve para reconocer las notas, **en el dispositivo y en el momento**. El sonido de la práctica no se graba ni se envía. Las excepciones son cosas que tú mismo pides: grabar un video, mandar una opinión por voz sobre la clase o importar una grabación.
 - Enviamos **estadísticas de uso** ligadas a un código aleatorio de la instalación, **sin nombre, correo, edad, texto escrito ni ubicación**. Puedes desactivarlas en Ajustes.
 - El **profesor** y la **voz natural** funcionan **en el propio dispositivo**. La conversación solo sale del teléfono si activas, en el Laboratorio, el profesor por API con tu propia clave de Anthropic.
@@ -61,10 +61,10 @@ Algunas funciones solo existen en ciertas versiones de la app o están en **Ajus
 
 ### 2.3 Cuenta y sincronización (opcional)
 
-- **Datos de la cuenta:** si inicias sesión con Google, recibimos de Google el identificador de la cuenta, el nombre, el correo y la dirección de la foto de la cuenta. Hoy Google es la única forma de iniciar sesión.
-- **Datos sincronizados:** un documento por cuenta con los perfiles (nombre, edad, avatar y primeras respuestas), el progreso y los ajustes de cada perfil (sección 2.2, sin los archivos), XP, tiempo practicado, metas y desafíos. El progreso guarda el identificador de cada canción; para un archivo MIDI o MusicXML importado, ese identificador contiene el nombre del archivo. No sincronizamos audio, videos, archivos de música, claves, la conversación con el profesor ni el nombre y el correo de la cuenta de Google.
+- **Datos de la cuenta:** si inicias sesión con Google, recibimos de Google el identificador de la cuenta, el nombre, el correo y la dirección de la foto de la cuenta. Si inicias sesión con Apple (solo en iPhone y iPad), recibimos de Apple el identificador de la cuenta, el nombre que confirmes y el correo, que puede ser una dirección de reenvío de Apple si prefieres ocultar el tuyo. Apple no nos pasa ninguna foto. Hoy esas son las dos formas de iniciar sesión; en Android, solo la de Google.
+- **Datos sincronizados:** un documento por cuenta con los perfiles (nombre, edad, avatar y primeras respuestas), el progreso y los ajustes de cada perfil (sección 2.2, sin los archivos), XP, tiempo practicado, metas y desafíos. El progreso guarda el identificador de cada canción; para un archivo MIDI o MusicXML importado, ese identificador contiene el nombre del archivo. No sincronizamos audio, videos, archivos de música, claves, la conversación con el profesor ni el nombre y el correo de la cuenta de Google o de Apple.
 - **Respuestas del cuestionario del sitio:** si respondes el cuestionario en cascata.pro y creas la cuenta al final, las respuestas quedan guardadas en tu cuenta: nombre, edad, experiencia con el piano, si tienes piano y qué instrumento, si piensas tener uno, cómo conociste Cascata, motivaciones, objetivos, días por semana y minutos por día de estudio, la primera canción, cuántas personas de la casa quieren tocar y el texto libre que escribas. Cuando inicias sesión en la app con la misma cuenta y eliges la opción de que ya hiciste el cuestionario en el sitio, la app lee las respuestas para completar el inicio y solo pregunta lo que falta. La app no usa las personas de la casa ni el texto libre.
-- **De dónde vienen:** de Google, al iniciar sesión, del cuestionario del sitio y de tu uso de la app.
+- **De dónde vienen:** de Google o de Apple, al iniciar sesión, del cuestionario del sitio y de tu uso de la app.
 - **Para qué:** crear y mantener la cuenta, llevar el progreso a los otros dispositivos en los que inicies sesión y empezar la app con las respuestas que ya diste en el sitio.
 - **Base legal:** ejecución del contrato; para las respuestas del cuestionario, procedimientos previos al contrato, a tu pedido (art. 7, V).
 - **Dónde se guardan:** la cuenta en Firebase Authentication (Google, EE. UU.); el documento sincronizado y las respuestas del cuestionario en Cloud Firestore (Google), en São Paulo, Brasil. Solo tú, con la sesión iniciada en tu cuenta, puedes leer esos documentos. En el dispositivo, las claves de acceso se guardan en el Llavero del iPhone, solo en este dispositivo (no van a copias restauradas en otro dispositivo), o cifradas por el Android Keystore (Android). La foto de la cuenta se carga directamente desde los servidores de Google.
@@ -170,7 +170,7 @@ El sitio cascata.pro se crea y se aloja en la plataforma **Lume** (Autobuilder),
 
 - **De ti:** cuando creas un perfil, respondes las primeras preguntas, escribes un informe, grabas una opinión, importas una canción o nos mandas un correo.
 - **Automáticamente:** por tu uso de la app, con los permisos que diste (micrófono, cámara, Bluetooth, notificaciones) y por las estadísticas de uso.
-- **De otras empresas:** de Google, cuando inicias sesión con tu cuenta de Google; de Apple o Google, sobre tu suscripción; y de los sitios de donde vienen los enlaces que importas (título y portada).
+- **De otras empresas:** de Google o de Apple, cuando inicias sesión con una cuenta suya, y también sobre tu suscripción; y de los sitios de donde vienen los enlaces que importas (título y portada).
 - **Del sitio:** cuando entras en la lista de espera, respondes el cuestionario o creas la cuenta al final.
 
 ---
@@ -181,7 +181,7 @@ El sitio cascata.pro se crea y se aloja en la plataforma **Lume** (Autobuilder),
 - El **sitio cascata.pro** no usa cookies, herramientas de anuncios ni estadísticas de otras empresas. Guarda en el navegador (almacenamiento local) solo lo que describe la sección 2.12, y el inicio de sesión de Google en el cuestionario guarda en el navegador lo necesario para mantener tu sesión. Cloudflare puede usar cookies estrictamente necesarias de seguridad, contra robots y ataques. Las páginas legales están en GitHub Pages, que recibe la dirección IP de quien las abre, según las reglas de GitHub.
 - La app **no tiene SDK de publicidad, de atribución de marketing ni de redes sociales.**
 - Servicios de otras empresas que la app usa y que reciben datos:
-  - **inicio de sesión:** Google Sign-In (iPhone), Credential Manager y Google Play services (Android), y Firebase Authentication;
+  - **inicio de sesión:** Google Sign-In e Iniciar sesión con Apple (iPhone), Credential Manager y Google Play services (Android), y Firebase Authentication;
   - **sincronización:** Cloud Firestore (Google);
   - **estadísticas:** PostHog, llamado directamente por su API, sin SDK;
   - **compras:** StoreKit (Apple) y Google Play Billing (Google);
@@ -279,7 +279,7 @@ El documento sincronizado y el servidor de lecciones están en Brasil.
 - En Android, los datos de la app quedan fuera de la copia de seguridad de Google. En iPhone, iCloud puede incluir los datos de la app en las copias de seguridad que activaste; esas copias las hace Apple, bajo tu cuenta.
 - Los archivos del profesor y de la voz se verifican con una huella digital (SHA-256) después de la descarga.
 - Damos acceso a los datos solo a quien lo necesita y exigimos lo mismo a los encargados.
-- Si crees que alguien entró en tu cuenta, cierra sesión en la app, cambia la contraseña de tu cuenta de Google y avísanos en contato@cascata.pro.
+- Si crees que alguien entró en tu cuenta, cierra sesión en la app, cambia la contraseña de la cuenta de Google o de Apple con la que inicias sesión y avísanos en contato@cascata.pro.
 - Ningún sistema es totalmente seguro. Si hay un incidente que pueda suponer un riesgo o daño relevante, te avisaremos a ti y a la ANPD, como exige la ley.
 
 ---

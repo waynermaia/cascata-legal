@@ -6,7 +6,7 @@ Você pode apagar a sua conta e os dados guardados fora do aparelho a qualquer m
 
 **Sem o app:** escreva para contato@cascata.pro, do e-mail usado na conta, com o assunto "Excluir conta do Cascata". Fazemos a exclusão em até 15 dias.
 
-**O que é apagado:** a conta (nome, e-mail e foto da conta Google), os perfis e o progresso sincronizado (passos da trilha, músicas tocadas, metas e desafios), as respostas do questionário do site cascata.pro e, com o identificador da instalação, as estatísticas de uso.
+**O que é apagado:** a conta (nome, e-mail e, na conta Google, foto), os perfis e o progresso sincronizado (passos da trilha, músicas tocadas, metas e desafios), as respostas do questionário do site cascata.pro e, com o identificador da instalação, as estatísticas de uso.
 
 **O que fica e por quanto tempo:**
 
@@ -35,7 +35,7 @@ You can delete your Cascata account and the data kept outside your device at any
 
 **Without the app:** write to contato@cascata.pro, from the e-mail used in the account, with the subject "Delete Cascata account". We carry out the deletion within 15 days.
 
-**What is deleted:** the account (name, e-mail and photo of the Google account), the profiles and the synced progress (path steps, songs played, goals and challenges), the answers to the cascata.pro website quiz and, with the install identifier, the usage statistics.
+**What is deleted:** the account (name, e-mail and, for a Google account, photo), the profiles and the synced progress (path steps, songs played, goals and challenges), the answers to the cascata.pro website quiz and, with the install identifier, the usage statistics.
 
 **What is kept and for how long:**
 
@@ -64,7 +64,7 @@ Puedes eliminar tu cuenta de Cascata y los datos guardados fuera del dispositivo
 
 **Sin la app:** escribe a contato@cascata.pro, desde el correo usado en la cuenta, con el asunto "Eliminar cuenta de Cascata". Hacemos la eliminación en un plazo de 15 días.
 
-**Qué se elimina:** la cuenta (nombre, correo y foto de la cuenta de Google), los perfiles y el progreso sincronizado (pasos de la ruta, canciones tocadas, metas y desafíos), las respuestas del cuestionario del sitio cascata.pro y, con el identificador de instalación, las estadísticas de uso.
+**Qué se elimina:** la cuenta (nombre, correo y, en la cuenta de Google, foto), los perfiles y el progreso sincronizado (pasos de la ruta, canciones tocadas, metas y desafíos), las respuestas del cuestionario del sitio cascata.pro y, con el identificador de instalación, las estadísticas de uso.
 
 **Qué se guarda y por cuánto tiempo:**
 

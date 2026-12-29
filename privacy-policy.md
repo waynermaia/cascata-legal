@@ -1,6 +1,6 @@
 # Cascata Privacy Policy
 
-**Version:** 3.3 · **Last updated:** December 29, 2026
+**Version:** 3.4 · **Last updated:** December 29, 2026
 
 This policy explains what personal data the Cascata app and the cascata.pro website handle, where it comes from, what it is for, who it is shared with, how long it is kept and how you exercise your rights. It applies together with the Cascata Terms of Use.
 
@@ -47,7 +47,7 @@ Some features exist only in certain versions of the app, or sit under **Settings
 - **Where it comes from:** you type or choose it.
 - **What for:** greeting the person by name, building the path and the study pace, keeping each person's progress apart and suiting the lessons to the age of who plays.
 - **Legal basis:** performance of a contract (art. 7, V). For children, see section 10.
-- **Where it is kept:** on the device. It only leaves the device if you sign in (section 2.3).
+- **Where it is kept:** on the device. If you sign in, it also goes to your account (section 2.3). The first answers, without name, e-mail or age, also go into the usage statistics (section 2.4), which you can turn off in Settings. Those of people under 18 do not.
 
 ### 2.2 Progress, practice and settings
 

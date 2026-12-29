@@ -2,7 +2,7 @@
 
 # Política de Privacidad de Cascata
 
-**Versión:** 3.3 · **Última actualización:** 29 de diciembre de 2026
+**Versión:** 3.4 · **Última actualización:** 29 de diciembre de 2026
 
 Esta política explica qué datos personales tratan la app Cascata y el sitio cascata.pro, de dónde vienen, para qué sirven, con quién se comparten, cuánto tiempo se guardan y cómo ejerces tus derechos. Se aplica junto con los Términos de Uso de Cascata.
 
@@ -49,7 +49,7 @@ Algunas funciones solo existen en ciertas versiones de la app o están en **Ajus
 - **De dónde vienen:** los escribes o eliges tú.
 - **Para qué:** saludar a la persona por su nombre, armar la ruta y el ritmo de estudio, separar el progreso de cada persona y adecuar las clases a la edad de quien toca.
 - **Base legal:** ejecución del contrato (art. 7, V). Para niños, consulta la sección 10.
-- **Dónde se guardan:** en el dispositivo. Solo salen de él si inicias sesión (sección 2.3).
+- **Dónde se guardan:** en el dispositivo. Si inicias sesión, también van a tu cuenta (sección 2.3). Las primeras respuestas, sin nombre, correo ni edad, también entran en las estadísticas de uso (sección 2.4), que puedes desactivar en Ajustes. Las de menores de 18 años no entran.
 
 ### 2.2 Progreso, práctica y ajustes
 

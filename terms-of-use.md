@@ -1,6 +1,6 @@
 # Cascata Terms of Use
 
-**Version:** 3.1 · **Last updated:** December 22, 2026
+**Version:** 3.2 · **Last updated:** December 29, 2026
 
 These Terms are the contract between you and Cascata for the use of the app and of the cascata.pro website. The Privacy Policy is part of them and explains what we do with your data. Read both before using the app. If anything is unclear, write to contato@cascata.pro.
 
@@ -64,11 +64,11 @@ To accept, you must be an adult able to enter into a contract under the law of y
 
 The app works without an account: profiles and progress are kept on the device itself.
 
-If you wish, you can sign in with your Google account to keep your progress and take it to your other devices. Other ways of signing in may be added and will follow these same Terms.
+If you wish, you can sign in with your Google account or, on iPhone and iPad, your Apple Account, to keep your progress and take it to your other devices. Other ways of signing in may be added and will follow these same Terms.
 
 - Keep your account information correct and your access secure. Do not share your login.
 - You are responsible for what is done with your account.
-- If you think someone used your account without permission, sign out in the app, change your Google account password and tell us at contato@cascata.pro.
+- If you think someone used your account without permission, sign out in the app, change the password of the Google or Apple account you sign in with and tell us at contato@cascata.pro.
 - You can delete the account at any time under **Settings > Account > Delete all my data and my account**, or ask by e-mail.
 
 ---
@@ -353,7 +353,7 @@ The app offers a "teacher" based on artificial intelligence that talks with you 
 
 ## 17. Third-party services and content
 
-Some features depend on other companies' services, such as the Apple and Google stores, Google sign-in, Hugging Face (model downloads), the cloud provider that processes imported music, the sites the links come from, the networks where you publish your videos, Cloudflare (which hosts the cascata.pro website) and Anthropic, if you use your key. We do not control these services and are not responsible for their content, availability or practices. Their use follows each one's terms and policies.
+Some features depend on other companies' services, such as the Apple and Google stores, Google and Apple sign-in, Hugging Face (model downloads), the cloud provider that processes imported music, the sites the links come from, the networks where you publish your videos, Cloudflare (which hosts the cascata.pro website) and Anthropic, if you use your key. We do not control these services and are not responsible for their content, availability or practices. Their use follows each one's terms and policies.
 
 ---
 

@@ -1,6 +1,6 @@
 # Cascata Privacy Policy
 
-**Version:** 3.2 · **Last updated:** December 28, 2026
+**Version:** 3.3 · **Last updated:** December 29, 2026
 
 This policy explains what personal data the Cascata app and the cascata.pro website handle, where it comes from, what it is for, who it is shared with, how long it is kept and how you exercise your rights. It applies together with the Cascata Terms of Use.
 
@@ -66,7 +66,7 @@ Some features exist only in certain versions of the app, or sit under **Settings
 - **What for:** creating and keeping the account, taking your progress to the other devices you sign in on and starting the app with the answers you already gave on the website.
 - **Legal basis:** performance of a contract; for the quiz answers, steps prior to the contract, at your request (art. 7, V).
 - **Where it is kept:** the account in Firebase Authentication (Google, USA); the synced document and the quiz answers in Cloud Firestore (Google), in São Paulo, Brazil. Only you, signed in to your account, can read these documents. On the device, the access tokens are kept in the iPhone Keychain, on this device only (they do not go into backups restored on another device), or encrypted by the Android Keystore (Android). The account photo is loaded straight from Google's servers.
-- **For how long:** while the account exists. When you delete the account in the app, the account, the synced document and the website quiz answers are erased at once.
+- **For how long:** while the account exists. When you delete the account in the app, the account, the synced document and the website quiz answers are erased at once. If you signed in with Apple, we also ask Apple to end Cascata's authorisation; if that is not possible, the app shows how to end it in the device's Settings.
 
 ### 2.4 Usage statistics and identifiers
 

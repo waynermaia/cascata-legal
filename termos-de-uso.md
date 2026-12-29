@@ -1,6 +1,6 @@
 # Termos de Uso do Cascata
 
-**Versão:** 3.1 · **Última atualização:** 22 de dezembro de 2026
+**Versão:** 3.2 · **Última atualização:** 29 de dezembro de 2026
 
 Estes Termos são o contrato entre você e o Cascata para o uso do app e do site cascata.pro. A Política de Privacidade faz parte deles e explica o que fazemos com os seus dados. Leia os dois antes de usar o app. Se algo não ficar claro, escreva para contato@cascata.pro.
 
@@ -64,11 +64,11 @@ Para aceitar, você precisa ser maior de idade e capaz de assumir um contrato pe
 
 O app funciona sem conta: os perfis e o progresso ficam no próprio aparelho.
 
-Se quiser, você pode entrar com a sua conta Google para guardar o progresso e levá-lo aos seus outros aparelhos. Outras formas de entrar podem ser incluídas e seguirão estes mesmos Termos.
+Se quiser, você pode entrar com a sua conta Google ou, no iPhone e no iPad, com a sua conta da Apple, para guardar o progresso e levá-lo aos seus outros aparelhos. Outras formas de entrar podem ser incluídas e seguirão estes mesmos Termos.
 
 - Mantenha as informações da conta corretas e o acesso seguro. Não compartilhe o seu login.
 - Você responde pelo que for feito com a sua conta.
-- Se achar que alguém usou a sua conta sem permissão, saia da conta no app, troque a senha da conta Google e nos avise em contato@cascata.pro.
+- Se achar que alguém usou a sua conta sem permissão, saia da conta no app, troque a senha da conta Google ou da Apple com que você entra e nos avise em contato@cascata.pro.
 - Você pode excluir a conta a qualquer momento em **Ajustes > Conta > Apagar todos os meus dados e a minha conta**, ou pedir por e-mail.
 
 ---
@@ -353,7 +353,7 @@ O app oferece um "professor" baseado em inteligência artificial, que conversa c
 
 ## 17. Serviços e conteúdos de terceiros
 
-Algumas funções dependem de serviços de outras empresas, como as lojas da Apple e do Google, o login do Google, o Hugging Face (downloads dos modelos), o provedor de nuvem que processa a música importada, os sites de onde vêm os links, as redes onde você publica os seus vídeos, a Cloudflare (que hospeda o site cascata.pro) e a Anthropic, se você usar a sua chave. Não controlamos esses serviços e não respondemos pelo conteúdo, pela disponibilidade nem pelas práticas deles. O uso deles segue os termos e as políticas de cada um.
+Algumas funções dependem de serviços de outras empresas, como as lojas da Apple e do Google, o login do Google e o da Apple, o Hugging Face (downloads dos modelos), o provedor de nuvem que processa a música importada, os sites de onde vêm os links, as redes onde você publica os seus vídeos, a Cloudflare (que hospeda o site cascata.pro) e a Anthropic, se você usar a sua chave. Não controlamos esses serviços e não respondemos pelo conteúdo, pela disponibilidade nem pelas práticas deles. O uso deles segue os termos e as políticas de cada um.
 
 ---
 

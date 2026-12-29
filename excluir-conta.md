@@ -4,7 +4,7 @@ Você pode apagar a sua conta e os dados guardados fora do aparelho a qualquer m
 
 **Pelo app:** abra o Cascata, vá em Ajustes > Conta e toque em **Apagar todos os meus dados e a minha conta**. A conta, o progresso sincronizado e as respostas do questionário do site são apagados na hora, e o app abre um e-mail pronto para nós com o identificador da instalação, para apagarmos também as estatísticas de uso.
 
-**Sem o app:** escreva para contato@cascata.pro, do e-mail usado na conta, com o assunto "Excluir conta do Cascata". Fazemos a exclusão em até 15 dias.
+**Sem o app:** escreva para contato@cascata.pro, do e-mail usado na conta, com o assunto "Excluir conta do Cascata". Fazemos a exclusão em até 15 dias. Se você entrou com a Apple e escondeu o seu e-mail, prefira excluir pelo app; por e-mail, diga o endereço que a Apple criou para o Cascata, que aparece nos Ajustes do aparelho > seu nome > Iniciar sessão com a Apple > Cascata. Nesse mesmo lugar, toque em Apagar para encerrar a autorização.
 
 **O que é apagado:** a conta (nome, e-mail e, na conta Google, foto), os perfis e o progresso sincronizado (passos da trilha, músicas tocadas, metas e desafios), as respostas do questionário do site cascata.pro e, com o identificador da instalação, as estatísticas de uso.
 
@@ -33,7 +33,7 @@ You can delete your Cascata account and the data kept outside your device at any
 
 **In the app:** open Cascata, go to Settings > Account and tap **Delete all my data and my account**. The account, the synced progress and the website quiz answers are erased at once, and the app opens a pre-filled e-mail to us with the install identifier, so we can also delete the usage statistics.
 
-**Without the app:** write to contato@cascata.pro, from the e-mail used in the account, with the subject "Delete Cascata account". We carry out the deletion within 15 days.
+**Without the app:** write to contato@cascata.pro, from the e-mail used in the account, with the subject "Delete Cascata account". We carry out the deletion within 15 days. If you signed in with Apple and hid your e-mail, deleting in the app is easier; by e-mail, tell us the address Apple created for Cascata, shown in the device's Settings > your name > Sign in with Apple > Cascata. In that same place, tap Delete to end the authorisation.
 
 **What is deleted:** the account (name, e-mail and, for a Google account, photo), the profiles and the synced progress (path steps, songs played, goals and challenges), the answers to the cascata.pro website quiz and, with the install identifier, the usage statistics.
 
@@ -62,7 +62,7 @@ Puedes eliminar tu cuenta de Cascata y los datos guardados fuera del dispositivo
 
 **En la app:** abre Cascata, entra en Ajustes > Cuenta y toca **Borrar todos mis datos y mi cuenta**. La cuenta, el progreso sincronizado y las respuestas del cuestionario del sitio se borran en el acto, y la app abre un correo listo para nosotros con el identificador de instalación, para que borremos también las estadísticas de uso.
 
-**Sin la app:** escribe a contato@cascata.pro, desde el correo usado en la cuenta, con el asunto "Eliminar cuenta de Cascata". Hacemos la eliminación en un plazo de 15 días.
+**Sin la app:** escribe a contato@cascata.pro, desde el correo usado en la cuenta, con el asunto "Eliminar cuenta de Cascata". Hacemos la eliminación en un plazo de 15 días. Si iniciaste sesión con Apple y ocultaste tu correo, es más fácil eliminarla en la app; por correo, dinos la dirección que Apple creó para Cascata, que aparece en Configuración del dispositivo > tu nombre > Iniciar sesión con Apple > Cascata. En ese mismo lugar, toca Eliminar para terminar la autorización.
 
 **Qué se elimina:** la cuenta (nombre, correo y, en la cuenta de Google, foto), los perfiles y el progreso sincronizado (pasos de la ruta, canciones tocadas, metas y desafíos), las respuestas del cuestionario del sitio cascata.pro y, con el identificador de instalación, las estadísticas de uso.
 

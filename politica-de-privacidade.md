@@ -1,6 +1,6 @@
 # Política de Privacidade do Cascata
 
-**Versão:** 3.2 · **Última atualização:** 28 de dezembro de 2026
+**Versão:** 3.3 · **Última atualização:** 29 de dezembro de 2026
 
 Esta política explica que dados pessoais o app Cascata e o site cascata.pro tratam, de onde eles vêm, para que servem, com quem são compartilhados, por quanto tempo ficam guardados e como você exerce os seus direitos. Ela vale junto com os Termos de Uso do Cascata.
 
@@ -66,7 +66,7 @@ Algumas funções só existem em certas versões do app ou ficam em **Ajustes > 
 - **Para quê:** criar e manter a conta, levar o progresso para os outros aparelhos em que você entrar e começar o app com as respostas que você já deu no site.
 - **Base legal:** execução do contrato; para as respostas do questionário, procedimentos preliminares ao contrato, a seu pedido (art. 7º, V).
 - **Onde ficam:** a conta no Firebase Authentication (Google, EUA); o documento sincronizado e as respostas do questionário no Cloud Firestore (Google), em São Paulo, Brasil. Só você, conectado à sua conta, consegue ler esses documentos. No aparelho, as chaves de acesso ficam no Keychain do iPhone, só neste aparelho (não vão para backups restaurados em outro aparelho), ou cifradas pelo Android Keystore (Android). A foto da conta é carregada direto dos servidores do Google.
-- **Por quanto tempo:** enquanto a conta existir. Ao excluir a conta pelo app, a conta, o documento sincronizado e as respostas do questionário do site são apagados na hora.
+- **Por quanto tempo:** enquanto a conta existir. Ao excluir a conta pelo app, a conta, o documento sincronizado e as respostas do questionário do site são apagados na hora. Se você entrou com a Apple, também pedimos que ela encerre a autorização do Cascata; se isso não for possível, o app mostra como encerrar nos Ajustes do aparelho.
 
 ### 2.4 Estatísticas de uso e identificadores
 
